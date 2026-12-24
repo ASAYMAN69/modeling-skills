@@ -36,6 +36,10 @@ From the Claude/Blender workflow in the 3rd source: don't just name the object a
 
 For Unreal/technical-art briefs, use the production-vocabulary terms (World Partition/HLOD/streaming, Lumen vs baked lighting, VSM/CSM, SSR vs ray-traced reflections, ORM/mask maps, Control Rig vs IK/FK, Nanite/LOD/draw-call budgets, Niagara/Chaos, etc.). The full list is in `terms/` (147 entries tagged `unreal-glossary`) and the six ready-to-use blocks are in [workflows/unreal-tech-art-brief.md](workflows/unreal-tech-art-brief.md). Version-specific behavior (Lumen, Lightmass, Nanite, VSM, DLSS/FSR/TSR) is flagged in term notes rather than assumed.
 
+## Note — poetic/ambiguous transcripts (realism keywords)
+
+When a transcript is poetic or unclear (e.g. the realism transcript), save the user's exact wording and a best-effort gloss, but do **not** invent standard techniques: file ambiguous lines as their own entries with a REVIEW_NEEDED flag. The realism batch added 8 such files (`darkness`, `light`, `heads-falling`, `things-fade`, `shower`, `thinkers`, `your-eye`, `comment-milkshake`); the transcript's line boundaries do not clearly delimit the user's claimed eight.
+
 ## Template — keyword-stacked prompt
 
 ```
