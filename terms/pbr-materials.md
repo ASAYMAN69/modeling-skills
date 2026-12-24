@@ -16,3 +16,11 @@ Physically based materials: base color, roughness, and metalness tuned per surfa
 
 ## Notes
 - The transcript's test for success: "wood looks like wood, and metal shines like metal" — name the material behavior, not just the material name.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**PBR** — physically based rendering; a consistent model of how light interacts with surfaces.[^2]"  (section: UV, texturing, and materials)
+    Detail as written: physically based rendering; a consistent model of how light interacts with surfaces.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.

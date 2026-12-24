@@ -16,3 +16,13 @@ Light enters a material, scatters inside, and exits — thin translucent things 
 
 ## Notes
 - Sculta equivalent: brighten thin geometry facing the light + slight emissive tint.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**Subsurface scattering** — light penetrating and scattering beneath skin or wax."  (section: Organic modeling and sculpting)
+    Detail as written: light penetrating and scattering beneath skin or wax.
+  - "**Subsurface** — light scattering beneath the surface."  (section: UV, texturing, and materials)
+    Detail as written: light scattering beneath the surface.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.

@@ -16,3 +16,11 @@ Soft-edged contact and cast shadows anchor objects to surfaces and give light di
 
 ## Notes
 - Sculta's renderer has no shadow maps; emulate with a dark soft-edged contact disc under the object plus a ground/table surface.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**Soft shadows** — blurred shadows from large or distant sources."  (section: Lighting, camera, and rendering)
+    Detail as written: blurred shadows from large or distant sources.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.

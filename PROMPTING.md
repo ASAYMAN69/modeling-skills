@@ -28,6 +28,10 @@ Every keyword in the prompt must name **the element it acts on** and **the visib
 ## Rule 5 — Post is last, never first
 Bloom/grading/DOF cannot rescue blocky geometry. They are the final two steps.
 
+## Rule 6 — Brief it like a technical director (prompt-md glossary)
+
+From the Claude/Blender workflow in the 3rd source: don't just name the object and keywords. Give the brief a studio would give: role, task, use case, style, real-world dimensions, construction method, topology rules (quad-dominant, edge flow, no n-gons, manifold), detail hierarchy (primary → secondary → tertiary), materials as PBR values, lighting/camera (key/fill/rim, focal length), deliverable (format + poly budget), and verification (render front/side/three-quarter after each pass and inspect before continuing). Work in passes: blockout → real shapes → bevel → materials/lighting. Full formula: [workflows/prompt-md-glossary.md](workflows/prompt-md-glossary.md).
+
 ## Template — keyword-stacked prompt
 
 ```
@@ -40,4 +44,4 @@ Camera: shallow depth of field, background melts away. Bloom and warm color grad
 ```
 
 ## Term index
-All 24 terms live in [`terms/`](terms/) — one file per term with category, source line, "use it where", and prompt-ready phrasing. Start with the [README index](README.md#term-index).
+All 402 terms live in [`terms/`](terms/) — one file per term with category, source line, "use it where", and prompt-ready phrasing (378 of them harvested from the prompt-md glossary, the 3rd source). Start with the [README index](README.md#term-index). 17 similar-but-not-the-same entries from that harvest are flagged for clarification in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md).

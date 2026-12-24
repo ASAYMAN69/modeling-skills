@@ -1,35 +1,3657 @@
 {
   "version": 1,
   "updated": "2026-12-24",
-  "sources": ["video1-snow-globe", "video2-jungle"],
+  "sources": [
+    "video1-snow-globe",
+    "video2-jungle",
+    "prompt-md"
+  ],
   "terms": [
-    {"slug": "bevel", "name": "Bevel", "category": "Geometry / form", "file": "terms/bevel.md", "sources": ["video1"]},
-    {"slug": "subdivision", "name": "Subdivision", "category": "Geometry / form", "file": "terms/subdivision.md", "sources": ["video1"]},
-    {"slug": "procedural-modeling", "name": "Procedural Modeling", "category": "Construction method", "file": "terms/procedural-modeling.md", "sources": ["video1"]},
-    {"slug": "pbr-materials", "name": "PBR Materials", "category": "Materials / shading", "file": "terms/pbr-materials.md", "sources": ["video1"]},
-    {"slug": "glass-transmission", "name": "Glass Transmission", "category": "Materials / light transport", "file": "terms/glass-transmission.md", "sources": ["video1"]},
-    {"slug": "emissive-lighting", "name": "Emissive Lighting", "category": "Lighting", "file": "terms/emissive-lighting.md", "sources": ["video1"]},
-    {"slug": "soft-shadows", "name": "Soft Shadows", "category": "Lighting / grounding", "file": "terms/soft-shadows.md", "sources": ["video1", "video2"]},
-    {"slug": "particle-system", "name": "Particle System", "category": "Effects / atmosphere", "file": "terms/particle-system.md", "sources": ["video1", "video2"]},
-    {"slug": "depth-of-field", "name": "Depth of Field", "category": "Camera / optics", "file": "terms/depth-of-field.md", "sources": ["video1"]},
-    {"slug": "bloom-color-grading", "name": "Bloom and Color Grading", "category": "Post / look", "file": "terms/bloom-color-grading.md", "sources": ["video1"]},
-    {"slug": "displacement-mapping", "name": "Displacement Mapping", "category": "Geometry detail / surface", "file": "terms/displacement-mapping.md", "sources": ["video2"]},
-    {"slug": "procedural-texture", "name": "Procedural Texture", "category": "Materials / surface detail", "file": "terms/procedural-texture.md", "sources": ["video2"]},
-    {"slug": "alpha-mask", "name": "Alpha Mask", "category": "Transparency / cutout", "file": "terms/alpha-mask.md", "sources": ["video2"]},
-    {"slug": "fractal-tree", "name": "Fractal Tree", "category": "Vegetation / procedural growth", "file": "terms/fractal-tree.md", "sources": ["video2"]},
-    {"slug": "planar-reflection", "name": "Planar Reflection", "category": "Reflection / water", "file": "terms/planar-reflection.md", "sources": ["video2"]},
-    {"slug": "flow-map-distortion", "name": "Flow Map Distortion", "category": "Water / motion", "file": "terms/flow-map-distortion.md", "sources": ["video2"]},
-    {"slug": "ambient-occlusion", "name": "Ambient Occlusion", "category": "Lighting / contact detail", "file": "terms/ambient-occlusion.md", "sources": ["video2"]},
-    {"slug": "volumetric-lighting", "name": "Volumetric Lighting", "category": "Lighting / atmosphere", "file": "terms/volumetric-lighting.md", "sources": ["video2"]},
-    {"slug": "poisson-disc-sampling", "name": "Poisson Disc Sampling", "category": "Scattering / distribution", "file": "terms/poisson-disc-sampling.md", "sources": ["video2"]},
-    {"slug": "texture-splatting", "name": "Texture Splatting", "category": "Materials / blending", "file": "terms/texture-splatting.md", "sources": ["video2"]},
-    {"slug": "turbulence-texture", "name": "Turbulence Texture", "category": "Materials / flow detail", "file": "terms/turbulence-texture.md", "sources": ["video2"]},
-    {"slug": "edgewear", "name": "Edgewear", "category": "Wear / detail", "file": "terms/edgewear.md", "sources": ["video2"]},
-    {"slug": "subsurface-scattering", "name": "Subsurface Scattering", "category": "Materials / light transport", "file": "terms/subsurface-scattering.md", "sources": ["video2"]},
-    {"slug": "global-illumination", "name": "Global Illumination", "category": "Lighting", "file": "terms/global-illumination.md", "sources": ["video2"]}
+    {
+      "slug": "bevel",
+      "name": "Bevel",
+      "category": "Geometry / form",
+      "file": "terms/bevel.md",
+      "sources": [
+        "video1",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "subdivision",
+      "name": "Subdivision",
+      "category": "Geometry / form",
+      "file": "terms/subdivision.md",
+      "sources": [
+        "video1"
+      ]
+    },
+    {
+      "slug": "procedural-modeling",
+      "name": "Procedural Modeling",
+      "category": "Construction method",
+      "file": "terms/procedural-modeling.md",
+      "sources": [
+        "video1"
+      ]
+    },
+    {
+      "slug": "pbr-materials",
+      "name": "PBR Materials",
+      "category": "Materials / shading",
+      "file": "terms/pbr-materials.md",
+      "sources": [
+        "video1",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "glass-transmission",
+      "name": "Glass Transmission",
+      "category": "Materials / light transport",
+      "file": "terms/glass-transmission.md",
+      "sources": [
+        "video1"
+      ]
+    },
+    {
+      "slug": "emissive-lighting",
+      "name": "Emissive Lighting",
+      "category": "Lighting",
+      "file": "terms/emissive-lighting.md",
+      "sources": [
+        "video1"
+      ]
+    },
+    {
+      "slug": "soft-shadows",
+      "name": "Soft Shadows",
+      "category": "Lighting / grounding",
+      "file": "terms/soft-shadows.md",
+      "sources": [
+        "video1",
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "particle-system",
+      "name": "Particle System",
+      "category": "Effects / atmosphere",
+      "file": "terms/particle-system.md",
+      "sources": [
+        "video1",
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "depth-of-field",
+      "name": "Depth of Field",
+      "category": "Camera / optics",
+      "file": "terms/depth-of-field.md",
+      "sources": [
+        "video1",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bloom-color-grading",
+      "name": "Bloom and Color Grading",
+      "category": "Post / look",
+      "file": "terms/bloom-color-grading.md",
+      "sources": [
+        "video1"
+      ]
+    },
+    {
+      "slug": "displacement-mapping",
+      "name": "Displacement Mapping",
+      "category": "Geometry detail / surface",
+      "file": "terms/displacement-mapping.md",
+      "sources": [
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "procedural-texture",
+      "name": "Procedural Texture",
+      "category": "Materials / surface detail",
+      "file": "terms/procedural-texture.md",
+      "sources": [
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "alpha-mask",
+      "name": "Alpha Mask",
+      "category": "Transparency / cutout",
+      "file": "terms/alpha-mask.md",
+      "sources": [
+        "video2"
+      ]
+    },
+    {
+      "slug": "fractal-tree",
+      "name": "Fractal Tree",
+      "category": "Vegetation / procedural growth",
+      "file": "terms/fractal-tree.md",
+      "sources": [
+        "video2"
+      ]
+    },
+    {
+      "slug": "planar-reflection",
+      "name": "Planar Reflection",
+      "category": "Reflection / water",
+      "file": "terms/planar-reflection.md",
+      "sources": [
+        "video2"
+      ]
+    },
+    {
+      "slug": "flow-map-distortion",
+      "name": "Flow Map Distortion",
+      "category": "Water / motion",
+      "file": "terms/flow-map-distortion.md",
+      "sources": [
+        "video2"
+      ]
+    },
+    {
+      "slug": "ambient-occlusion",
+      "name": "Ambient Occlusion",
+      "category": "Lighting / contact detail",
+      "file": "terms/ambient-occlusion.md",
+      "sources": [
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "volumetric-lighting",
+      "name": "Volumetric Lighting",
+      "category": "Lighting / atmosphere",
+      "file": "terms/volumetric-lighting.md",
+      "sources": [
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "poisson-disc-sampling",
+      "name": "Poisson Disc Sampling",
+      "category": "Scattering / distribution",
+      "file": "terms/poisson-disc-sampling.md",
+      "sources": [
+        "video2"
+      ]
+    },
+    {
+      "slug": "texture-splatting",
+      "name": "Texture Splatting",
+      "category": "Materials / blending",
+      "file": "terms/texture-splatting.md",
+      "sources": [
+        "video2"
+      ]
+    },
+    {
+      "slug": "turbulence-texture",
+      "name": "Turbulence Texture",
+      "category": "Materials / flow detail",
+      "file": "terms/turbulence-texture.md",
+      "sources": [
+        "video2"
+      ]
+    },
+    {
+      "slug": "edgewear",
+      "name": "Edgewear",
+      "category": "Wear / detail",
+      "file": "terms/edgewear.md",
+      "sources": [
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "subsurface-scattering",
+      "name": "Subsurface Scattering",
+      "category": "Materials / light transport",
+      "file": "terms/subsurface-scattering.md",
+      "sources": [
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "global-illumination",
+      "name": "Global Illumination",
+      "category": "Lighting",
+      "file": "terms/global-illumination.md",
+      "sources": [
+        "video2",
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "vertex",
+      "name": "Vertex",
+      "category": "Geometry & form / topology",
+      "file": "terms/vertex.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "edge",
+      "name": "Edge",
+      "category": "Geometry & form / topology",
+      "file": "terms/edge.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "face",
+      "name": "Face",
+      "category": "Geometry & form / topology",
+      "file": "terms/face.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon",
+      "category": "Geometry & form / topology",
+      "file": "terms/polygon.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "tri",
+      "name": "Tri",
+      "category": "Geometry & form / topology",
+      "file": "terms/tri.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "quad",
+      "name": "Quad",
+      "category": "Geometry & form / topology",
+      "file": "terms/quad.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "n-gon",
+      "name": "N-gon",
+      "category": "Geometry & form / topology",
+      "file": "terms/n-gon.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "mesh",
+      "name": "Mesh",
+      "category": "Geometry & form / topology",
+      "file": "terms/mesh.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "topology",
+      "name": "Topology",
+      "category": "Geometry & form / topology",
+      "file": "terms/topology.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "edge-flow",
+      "name": "Edge flow",
+      "category": "Geometry & form / topology",
+      "file": "terms/edge-flow.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "edge-loop",
+      "name": "Edge loop",
+      "category": "Geometry & form / topology",
+      "file": "terms/edge-loop.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "edge-ring",
+      "name": "Edge ring",
+      "category": "Geometry & form / topology",
+      "file": "terms/edge-ring.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "pole",
+      "name": "Pole",
+      "category": "Geometry & form / topology",
+      "file": "terms/pole.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "manifold",
+      "name": "Manifold",
+      "category": "Geometry & form / topology",
+      "file": "terms/manifold.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "non-manifold",
+      "name": "Non-manifold",
+      "category": "Geometry & form / topology",
+      "file": "terms/non-manifold.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "normals",
+      "name": "Normals",
+      "category": "Geometry & form / topology",
+      "file": "terms/normals.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "flipped-normals",
+      "name": "Flipped normals",
+      "category": "Geometry & form / topology",
+      "file": "terms/flipped-normals.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "recalculate-normals",
+      "name": "Recalculate normals",
+      "category": "Geometry & form / topology",
+      "file": "terms/recalculate-normals.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "shading",
+      "name": "Shading",
+      "category": "Geometry & form / topology",
+      "file": "terms/shading.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "smooth-shading",
+      "name": "Smooth shading",
+      "category": "Geometry & form / topology",
+      "file": "terms/smooth-shading.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "flat-shading",
+      "name": "Flat shading",
+      "category": "Geometry & form / topology",
+      "file": "terms/flat-shading.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "auto-smooth-shade-smooth-by-angle",
+      "name": "Auto Smooth / Shade Smooth by Angle",
+      "category": "Geometry & form / topology",
+      "file": "terms/auto-smooth-shade-smooth-by-angle.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "silhouette",
+      "name": "Silhouette",
+      "category": "Geometry & form / topology",
+      "file": "terms/silhouette.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "proportions",
+      "name": "Proportions",
+      "category": "Geometry & form / topology",
+      "file": "terms/proportions.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "scale",
+      "name": "Scale",
+      "category": "Geometry & form / topology",
+      "file": "terms/scale.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "pivot-point",
+      "name": "Pivot point",
+      "category": "Geometry & form / topology",
+      "file": "terms/pivot-point.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "transform",
+      "name": "Transform",
+      "category": "Geometry & form / topology",
+      "file": "terms/transform.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "applied-transforms",
+      "name": "Applied transforms",
+      "category": "Geometry & form / topology",
+      "file": "terms/applied-transforms.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "origin",
+      "name": "Origin",
+      "category": "Geometry & form / topology",
+      "file": "terms/origin.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "duplicate-linked",
+      "name": "Duplicate linked",
+      "category": "Geometry & form / topology",
+      "file": "terms/duplicate-linked.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "instance",
+      "name": "Instance",
+      "category": "Geometry & form / topology",
+      "file": "terms/instance.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "collection",
+      "name": "Collection",
+      "category": "Geometry & form / topology",
+      "file": "terms/collection.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "parenting",
+      "name": "Parenting",
+      "category": "Geometry & form / topology",
+      "file": "terms/parenting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "hierarchy",
+      "name": "Hierarchy",
+      "category": "Geometry & form / topology",
+      "file": "terms/hierarchy.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "empty",
+      "name": "Empty",
+      "category": "Geometry & form / topology",
+      "file": "terms/empty.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lod",
+      "name": "LOD",
+      "category": "Geometry & form / topology",
+      "file": "terms/lod.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "polycount",
+      "name": "Polycount",
+      "category": "Geometry & form / topology",
+      "file": "terms/polycount.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "triangle-budget",
+      "name": "Triangle budget",
+      "category": "Geometry & form / topology",
+      "file": "terms/triangle-budget.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "decimation",
+      "name": "Decimation",
+      "category": "Geometry & form / topology",
+      "file": "terms/decimation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "retopology",
+      "name": "Retopology",
+      "category": "Geometry & form / topology",
+      "file": "terms/retopology.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "remesh",
+      "name": "Remesh",
+      "category": "Geometry & form / topology",
+      "file": "terms/remesh.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "voxel-remesh",
+      "name": "Voxel remesh",
+      "category": "Geometry & form / topology",
+      "file": "terms/voxel-remesh.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "boolean",
+      "name": "Boolean",
+      "category": "Geometry & form / topology",
+      "file": "terms/boolean.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "boolean-cleanup",
+      "name": "Boolean cleanup",
+      "category": "Geometry & form / topology",
+      "file": "terms/boolean-cleanup.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "watertight",
+      "name": "Watertight",
+      "category": "Geometry & form / topology",
+      "file": "terms/watertight.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "shell-solidify",
+      "name": "Shell / Solidify",
+      "category": "Geometry & form / topology",
+      "file": "terms/shell-solidify.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "hollowing",
+      "name": "Hollowing",
+      "category": "Geometry & form / topology",
+      "file": "terms/hollowing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "wall-thickness",
+      "name": "Wall thickness",
+      "category": "Geometry & form / topology",
+      "file": "terms/wall-thickness.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "intersection",
+      "name": "Intersection",
+      "category": "Geometry & form / topology",
+      "file": "terms/intersection.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "z-fighting",
+      "name": "Z-fighting",
+      "category": "Geometry & form / topology",
+      "file": "terms/z-fighting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "clipping",
+      "name": "Clipping",
+      "category": "Geometry & form / topology",
+      "file": "terms/clipping.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "primitive",
+      "name": "Primitive",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/primitive.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "blockout",
+      "name": "Blockout",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/blockout.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "block-in",
+      "name": "Block-in",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/block-in.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "extrude",
+      "name": "Extrude",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/extrude.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "inset",
+      "name": "Inset",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/inset.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "chamfer",
+      "name": "Chamfer",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/chamfer.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bevel-segments",
+      "name": "Bevel segments",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/bevel-segments.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bevel-width",
+      "name": "Bevel width",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/bevel-width.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "loop-cut",
+      "name": "Loop cut",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/loop-cut.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "slide",
+      "name": "Slide",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/slide.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "knife",
+      "name": "Knife",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/knife.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bridge-edge-loops",
+      "name": "Bridge edge loops",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/bridge-edge-loops.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fill",
+      "name": "Fill",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/fill.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "grid-fill",
+      "name": "Grid fill",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/grid-fill.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "spin",
+      "name": "Spin",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/spin.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "screw-modifier",
+      "name": "Screw modifier",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/screw-modifier.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lathe",
+      "name": "Lathe",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/lathe.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "profile-curve",
+      "name": "Profile curve",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/profile-curve.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "sweep",
+      "name": "Sweep",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/sweep.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "loft",
+      "name": "Loft",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/loft.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "array",
+      "name": "Array",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/array.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "mirror-modifier",
+      "name": "Mirror modifier",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/mirror-modifier.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "symmetry",
+      "name": "Symmetry",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/symmetry.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "subdivision-surface",
+      "name": "Subdivision Surface",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/subdivision-surface.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "control-cage",
+      "name": "Control cage",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/control-cage.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "support-loops",
+      "name": "Support loops",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/support-loops.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "crease",
+      "name": "Crease",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/crease.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "shrinkwrap",
+      "name": "Shrinkwrap",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/shrinkwrap.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "snap",
+      "name": "Snap",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/snap.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "snap-animation",
+      "name": "Snap (animation)",
+      "category": "Rigging & animation",
+      "file": "terms/snap-animation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "proportional-editing",
+      "name": "Proportional editing",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/proportional-editing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "solidify",
+      "name": "Solidify",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/solidify.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "displace",
+      "name": "Displace",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/displace.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "simple-deform",
+      "name": "Simple Deform",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/simple-deform.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lattice",
+      "name": "Lattice",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/lattice.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "curve-bevel",
+      "name": "Curve bevel",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/curve-bevel.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bezier-curve",
+      "name": "Bezier curve",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/bezier-curve.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "nurbs",
+      "name": "NURBS",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/nurbs.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "sweep-profile",
+      "name": "Sweep profile",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/sweep-profile.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "hard-surface-modeling",
+      "name": "Hard-surface modeling",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/hard-surface-modeling.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "kitbashing",
+      "name": "Kitbashing",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/kitbashing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "greeble",
+      "name": "Greeble",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/greeble.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "panel-line",
+      "name": "Panel line",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/panel-line.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "seam",
+      "name": "Seam",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/seam.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "rivet",
+      "name": "Rivet",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/rivet.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bolt-screw-head",
+      "name": "Bolt / screw head",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/bolt-screw-head.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "vent",
+      "name": "Vent",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/vent.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "inset-panel",
+      "name": "Inset panel",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/inset-panel.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "chamfered-corner",
+      "name": "Chamfered corner",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/chamfered-corner.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fillet",
+      "name": "Fillet",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/fillet.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "thickness-variation",
+      "name": "Thickness variation",
+      "category": "Modeling operations / hard-surface",
+      "file": "terms/thickness-variation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "sculpting",
+      "name": "Sculpting",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/sculpting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "base-mesh",
+      "name": "Base mesh",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/base-mesh.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "blockout-volumes",
+      "name": "Blockout volumes",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/blockout-volumes.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "voxel-sculpting",
+      "name": "Voxel sculpting",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/voxel-sculpting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "dynamic-topology-dyntopo",
+      "name": "Dynamic topology / Dyntopo",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/dynamic-topology-dyntopo.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "multiresolution",
+      "name": "Multiresolution",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/multiresolution.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "anatomy",
+      "name": "Anatomy",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/anatomy.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "landmarks",
+      "name": "Landmarks",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/landmarks.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "muscle-insertion",
+      "name": "Muscle insertion",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/muscle-insertion.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fat-pads",
+      "name": "Fat pads",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/fat-pads.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "facial-landmarks",
+      "name": "Facial landmarks",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/facial-landmarks.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "primary-forms",
+      "name": "Primary forms",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/primary-forms.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "secondary-forms",
+      "name": "Secondary forms",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/secondary-forms.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "tertiary-details",
+      "name": "Tertiary details",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/tertiary-details.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "asymmetry",
+      "name": "Asymmetry",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/asymmetry.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "wrinkle-map",
+      "name": "Wrinkle map",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/wrinkle-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "blend-shapes-shape-keys",
+      "name": "Blend shapes / shape keys",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/blend-shapes-shape-keys.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "corrective-shape-key",
+      "name": "Corrective shape key",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/corrective-shape-key.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "cloth-folds",
+      "name": "Cloth folds",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/cloth-folds.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "gravity-folds",
+      "name": "Gravity folds",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/gravity-folds.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "microfiber-fuzz",
+      "name": "Microfiber / fuzz",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/microfiber-fuzz.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "hair-cards",
+      "name": "Hair cards",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/hair-cards.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "groom",
+      "name": "Groom",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/groom.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "feather-cards",
+      "name": "Feather cards",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/feather-cards.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "scale-cards",
+      "name": "Scale cards",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/scale-cards.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "pores",
+      "name": "Pores",
+      "category": "Organic modeling / sculpting",
+      "file": "terms/pores.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "uv-mapping",
+      "name": "UV mapping",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/uv-mapping.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "uv-unwrap",
+      "name": "UV unwrap",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/uv-unwrap.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "uv-island",
+      "name": "UV island",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/uv-island.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "uv-seam",
+      "name": "UV seam",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/uv-seam.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "texel-density",
+      "name": "Texel density",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/texel-density.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "udim",
+      "name": "UDIM",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/udim.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "overlapping-uvs",
+      "name": "Overlapping UVs",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/overlapping-uvs.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "uv-packing",
+      "name": "UV packing",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/uv-packing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lightmap-uv",
+      "name": "Lightmap UV",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/lightmap-uv.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "texture-map",
+      "name": "Texture map",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/texture-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "albedo-base-color",
+      "name": "Albedo / Base Color",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/albedo-base-color.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "diffuse",
+      "name": "Diffuse",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/diffuse.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "roughness",
+      "name": "Roughness",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/roughness.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "metallic",
+      "name": "Metallic",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/metallic.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "specular",
+      "name": "Specular",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/specular.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "glossiness",
+      "name": "Glossiness",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/glossiness.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "normal-map",
+      "name": "Normal map",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/normal-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bump-map",
+      "name": "Bump map",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/bump-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "height-map",
+      "name": "Height map",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/height-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "curvature-map",
+      "name": "Curvature map",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/curvature-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "position-map",
+      "name": "Position map",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/position-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "thickness-map",
+      "name": "Thickness map",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/thickness-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "id-map",
+      "name": "ID map",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/id-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "opacity-alpha",
+      "name": "Opacity / Alpha",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/opacity-alpha.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "emission",
+      "name": "Emission",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/emission.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "transmission",
+      "name": "Transmission",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/transmission.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "ior",
+      "name": "IOR",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/ior.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "clearcoat",
+      "name": "Clearcoat",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/clearcoat.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "sheen",
+      "name": "Sheen",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/sheen.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "anisotropy",
+      "name": "Anisotropy",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/anisotropy.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "metalness-roughness-workflow",
+      "name": "Metalness/roughness workflow",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/metalness-roughness-workflow.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "specular-glossiness-workflow",
+      "name": "Specular/glossiness workflow",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/specular-glossiness-workflow.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "shader",
+      "name": "Shader",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/shader.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "node-graph",
+      "name": "Node graph",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/node-graph.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "texture-baking",
+      "name": "Texture baking",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/texture-baking.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bake-cage",
+      "name": "Bake cage",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/bake-cage.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "trim-sheet",
+      "name": "Trim sheet",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/trim-sheet.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "texture-atlas",
+      "name": "Texture atlas",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/texture-atlas.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "decal",
+      "name": "Decal",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/decal.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "material-id",
+      "name": "Material ID",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/material-id.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "wear-and-tear",
+      "name": "Wear and tear",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/wear-and-tear.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "cavity-dirt",
+      "name": "Cavity dirt",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/cavity-dirt.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "rust-streaks",
+      "name": "Rust streaks",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/rust-streaks.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "grime-gradient",
+      "name": "Grime gradient",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/grime-gradient.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "roughness-breakup",
+      "name": "Roughness breakup",
+      "category": "Materials & surfaces / UV & texturing",
+      "file": "terms/roughness-breakup.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "render",
+      "name": "Render",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/render.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "render-engine",
+      "name": "Render engine",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/render-engine.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "rasterization",
+      "name": "Rasterization",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/rasterization.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "ray-tracing",
+      "name": "Ray tracing",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/ray-tracing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "path-tracing",
+      "name": "Path tracing",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/path-tracing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "direct-light",
+      "name": "Direct light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/direct-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "indirect-light",
+      "name": "Indirect light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/indirect-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "hdri",
+      "name": "HDRI",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/hdri.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "environment-map",
+      "name": "Environment map",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/environment-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "key-light",
+      "name": "Key light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/key-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fill-light",
+      "name": "Fill light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/fill-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "rim-light",
+      "name": "Rim light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/rim-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "practical-light",
+      "name": "Practical light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/practical-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "area-light",
+      "name": "Area light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/area-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "spot-light",
+      "name": "Spot light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/spot-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "point-light",
+      "name": "Point light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/point-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "sun-light",
+      "name": "Sun light",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/sun-light.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "three-point-lighting",
+      "name": "Three-point lighting",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/three-point-lighting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "god-rays",
+      "name": "God rays",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/god-rays.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "caustics",
+      "name": "Caustics",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/caustics.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "contact-shadow",
+      "name": "Contact shadow",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/contact-shadow.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "exposure",
+      "name": "Exposure",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/exposure.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "white-balance",
+      "name": "White balance",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/white-balance.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "color-management",
+      "name": "Color management",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/color-management.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "filmic-agx",
+      "name": "Filmic / AgX",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/filmic-agx.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bloom",
+      "name": "Bloom",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/bloom.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "focal-length",
+      "name": "Focal length",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/focal-length.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "f-stop-aperture",
+      "name": "F-stop / aperture",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/f-stop-aperture.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "shutter-speed",
+      "name": "Shutter speed",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/shutter-speed.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "motion-blur",
+      "name": "Motion blur",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/motion-blur.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "camera-angle",
+      "name": "Camera angle",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/camera-angle.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "three-quarter-view",
+      "name": "Three-quarter view",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/three-quarter-view.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "orthographic-view",
+      "name": "Orthographic view",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/orthographic-view.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "isometric-view",
+      "name": "Isometric view",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/isometric-view.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "hero-shot",
+      "name": "Hero shot",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/hero-shot.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "turntable",
+      "name": "Turntable",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/turntable.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "beauty-pass",
+      "name": "Beauty pass",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/beauty-pass.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "render-pass",
+      "name": "Render pass",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/render-pass.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "compositing",
+      "name": "Compositing",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/compositing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "denoising",
+      "name": "Denoising",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/denoising.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "sample-count",
+      "name": "Sample count",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/sample-count.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "noise",
+      "name": "Noise",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/noise.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fireflies",
+      "name": "Fireflies",
+      "category": "Lighting, camera & rendering",
+      "file": "terms/fireflies.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "rig",
+      "name": "Rig",
+      "category": "Rigging & animation",
+      "file": "terms/rig.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "armature",
+      "name": "Armature",
+      "category": "Rigging & animation",
+      "file": "terms/armature.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bone",
+      "name": "Bone",
+      "category": "Rigging & animation",
+      "file": "terms/bone.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "joint",
+      "name": "Joint",
+      "category": "Rigging & animation",
+      "file": "terms/joint.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "ik",
+      "name": "IK",
+      "category": "Rigging & animation",
+      "file": "terms/ik.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fk",
+      "name": "FK",
+      "category": "Rigging & animation",
+      "file": "terms/fk.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "control-rig",
+      "name": "Control rig",
+      "category": "Rigging & animation",
+      "file": "terms/control-rig.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "control-rig-unreal",
+      "name": "Control Rig (Unreal)",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/control-rig-unreal.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "deform-bone",
+      "name": "Deform bone",
+      "category": "Rigging & animation",
+      "file": "terms/deform-bone.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "weight-painting",
+      "name": "Weight painting",
+      "category": "Rigging & animation",
+      "file": "terms/weight-painting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "skinning",
+      "name": "Skinning",
+      "category": "Rigging & animation",
+      "file": "terms/skinning.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "vertex-group",
+      "name": "Vertex group",
+      "category": "Rigging & animation",
+      "file": "terms/vertex-group.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "rigid-weighting",
+      "name": "Rigid weighting",
+      "category": "Rigging & animation",
+      "file": "terms/rigid-weighting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "smooth-weighting",
+      "name": "Smooth weighting",
+      "category": "Rigging & animation",
+      "file": "terms/smooth-weighting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "joint-collapse",
+      "name": "Joint collapse",
+      "category": "Rigging & animation",
+      "file": "terms/joint-collapse.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "candy-wrapper",
+      "name": "Candy wrapper",
+      "category": "Rigging & animation",
+      "file": "terms/candy-wrapper.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "pole-target",
+      "name": "Pole target",
+      "category": "Rigging & animation",
+      "file": "terms/pole-target.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "retargeting",
+      "name": "Retargeting",
+      "category": "Rigging & animation",
+      "file": "terms/retargeting.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "mixamo",
+      "name": "Mixamo",
+      "category": "Rigging & animation",
+      "file": "terms/mixamo.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "humanoid-rig",
+      "name": "Humanoid rig",
+      "category": "Rigging & animation",
+      "file": "terms/humanoid-rig.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "facial-rig",
+      "name": "Facial rig",
+      "category": "Rigging & animation",
+      "file": "terms/facial-rig.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "blendshape",
+      "name": "Blendshape",
+      "category": "Rigging & animation",
+      "file": "terms/blendshape.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "morph-target",
+      "name": "Morph target",
+      "category": "Rigging & animation",
+      "file": "terms/morph-target.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "keyframe",
+      "name": "Keyframe",
+      "category": "Rigging & animation",
+      "file": "terms/keyframe.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "interpolation",
+      "name": "Interpolation",
+      "category": "Rigging & animation",
+      "file": "terms/interpolation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bezier-interpolation",
+      "name": "Bezier interpolation",
+      "category": "Rigging & animation",
+      "file": "terms/bezier-interpolation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "linear-interpolation",
+      "name": "Linear interpolation",
+      "category": "Rigging & animation",
+      "file": "terms/linear-interpolation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "constant-interpolation",
+      "name": "Constant interpolation",
+      "category": "Rigging & animation",
+      "file": "terms/constant-interpolation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "graph-editor",
+      "name": "Graph editor",
+      "category": "Rigging & animation",
+      "file": "terms/graph-editor.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "dope-sheet",
+      "name": "Dope sheet",
+      "category": "Rigging & animation",
+      "file": "terms/dope-sheet.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "nla",
+      "name": "NLA",
+      "category": "Rigging & animation",
+      "file": "terms/nla.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "action",
+      "name": "Action",
+      "category": "Rigging & animation",
+      "file": "terms/action.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "cycle",
+      "name": "Cycle",
+      "category": "Rigging & animation",
+      "file": "terms/cycle.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "walk-cycle",
+      "name": "Walk cycle",
+      "category": "Rigging & animation",
+      "file": "terms/walk-cycle.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "run-cycle",
+      "name": "Run cycle",
+      "category": "Rigging & animation",
+      "file": "terms/run-cycle.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "idle",
+      "name": "Idle",
+      "category": "Rigging & animation",
+      "file": "terms/idle.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "anticipation",
+      "name": "Anticipation",
+      "category": "Rigging & animation",
+      "file": "terms/anticipation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "follow-through",
+      "name": "Follow-through",
+      "category": "Rigging & animation",
+      "file": "terms/follow-through.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "overlap",
+      "name": "Overlap",
+      "category": "Rigging & animation",
+      "file": "terms/overlap.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "secondary-motion",
+      "name": "Secondary motion",
+      "category": "Rigging & animation",
+      "file": "terms/secondary-motion.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "easing",
+      "name": "Easing",
+      "category": "Rigging & animation",
+      "file": "terms/easing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "blocking",
+      "name": "Blocking",
+      "category": "Rigging & animation",
+      "file": "terms/blocking.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "spline",
+      "name": "Spline",
+      "category": "Rigging & animation",
+      "file": "terms/spline.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lip-sync",
+      "name": "Lip sync",
+      "category": "Rigging & animation",
+      "file": "terms/lip-sync.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "phoneme",
+      "name": "Phoneme",
+      "category": "Rigging & animation",
+      "file": "terms/phoneme.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "root-motion",
+      "name": "Root motion",
+      "category": "Rigging & animation",
+      "file": "terms/root-motion.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "in-place-animation",
+      "name": "In-place animation",
+      "category": "Rigging & animation",
+      "file": "terms/in-place-animation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "simulation",
+      "name": "Simulation",
+      "category": "FX, simulation & environment",
+      "file": "terms/simulation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "cloth-sim",
+      "name": "Cloth sim",
+      "category": "FX, simulation & environment",
+      "file": "terms/cloth-sim.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "hair-dynamics",
+      "name": "Hair dynamics",
+      "category": "FX, simulation & environment",
+      "file": "terms/hair-dynamics.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "rigid-body",
+      "name": "Rigid body",
+      "category": "FX, simulation & environment",
+      "file": "terms/rigid-body.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "soft-body",
+      "name": "Soft body",
+      "category": "FX, simulation & environment",
+      "file": "terms/soft-body.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fluid-sim",
+      "name": "Fluid sim",
+      "category": "FX, simulation & environment",
+      "file": "terms/fluid-sim.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "smoke-sim",
+      "name": "Smoke sim",
+      "category": "FX, simulation & environment",
+      "file": "terms/smoke-sim.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fire-sim",
+      "name": "Fire sim",
+      "category": "FX, simulation & environment",
+      "file": "terms/fire-sim.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "geometry-nodes",
+      "name": "Geometry nodes",
+      "category": "FX, simulation & environment",
+      "file": "terms/geometry-nodes.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "scatter",
+      "name": "Scatter",
+      "category": "FX, simulation & environment",
+      "file": "terms/scatter.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "instancing",
+      "name": "Instancing",
+      "category": "FX, simulation & environment",
+      "file": "terms/instancing.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "foliage",
+      "name": "Foliage",
+      "category": "FX, simulation & environment",
+      "file": "terms/foliage.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "terrain",
+      "name": "Terrain",
+      "category": "FX, simulation & environment",
+      "file": "terms/terrain.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "heightmap",
+      "name": "Heightmap",
+      "category": "FX, simulation & environment",
+      "file": "terms/heightmap.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "splat-map",
+      "name": "Splat map",
+      "category": "FX, simulation & environment",
+      "file": "terms/splat-map.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "asset-library",
+      "name": "Asset library",
+      "category": "FX, simulation & environment",
+      "file": "terms/asset-library.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "megascan",
+      "name": "Megascan",
+      "category": "FX, simulation & environment",
+      "file": "terms/megascan.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "photogrammetry",
+      "name": "Photogrammetry",
+      "category": "FX, simulation & environment",
+      "file": "terms/photogrammetry.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lidar-scan",
+      "name": "LiDAR scan",
+      "category": "FX, simulation & environment",
+      "file": "terms/lidar-scan.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "point-cloud",
+      "name": "Point cloud",
+      "category": "FX, simulation & environment",
+      "file": "terms/point-cloud.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "volumetric",
+      "name": "Volumetric",
+      "category": "FX, simulation & environment",
+      "file": "terms/volumetric.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "vdb",
+      "name": "VDB",
+      "category": "FX, simulation & environment",
+      "file": "terms/vdb.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "destruction-sim",
+      "name": "Destruction sim",
+      "category": "FX, simulation & environment",
+      "file": "terms/destruction-sim.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fracture",
+      "name": "Fracture",
+      "category": "FX, simulation & environment",
+      "file": "terms/fracture.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "debris",
+      "name": "Debris",
+      "category": "FX, simulation & environment",
+      "file": "terms/debris.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "unreal-engine",
+      "name": "Unreal Engine",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/unreal-engine.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "blueprint",
+      "name": "Blueprint",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/blueprint.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "actor",
+      "name": "Actor",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/actor.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "component",
+      "name": "Component",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/component.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "level",
+      "name": "Level",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/level.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "world-partition",
+      "name": "World Partition",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/world-partition.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "nanite",
+      "name": "Nanite",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/nanite.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lumen",
+      "name": "Lumen",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/lumen.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "virtual-shadow-maps",
+      "name": "Virtual Shadow Maps",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/virtual-shadow-maps.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "material-editor",
+      "name": "Material Editor",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/material-editor.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "material-instance",
+      "name": "Material Instance",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/material-instance.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "master-material",
+      "name": "Master material",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/master-material.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "texture-sampler",
+      "name": "Texture sampler",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/texture-sampler.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "post-process-volume",
+      "name": "Post-process volume",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/post-process-volume.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "sequencer",
+      "name": "Sequencer",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/sequencer.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "level-sequence",
+      "name": "Level Sequence",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/level-sequence.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "cine-camera",
+      "name": "Cine Camera",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/cine-camera.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "virtual-production",
+      "name": "Virtual production",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/virtual-production.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "metahuman",
+      "name": "MetaHuman",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/metahuman.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "ik-rig",
+      "name": "IK Rig",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/ik-rig.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "chaos",
+      "name": "Chaos",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/chaos.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "niagara",
+      "name": "Niagara",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/niagara.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "landscape",
+      "name": "Landscape",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/landscape.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "foliage-tool",
+      "name": "Foliage tool",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/foliage-tool.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "hlod",
+      "name": "HLOD",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/hlod.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lightmass",
+      "name": "Lightmass",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/lightmass.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "source-control",
+      "name": "Source control",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/source-control.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "cooking",
+      "name": "Cooking",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/cooking.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "packaging",
+      "name": "Packaging",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/packaging.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "optimization",
+      "name": "Optimization",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/optimization.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "draw-call",
+      "name": "Draw call",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/draw-call.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "overdraw",
+      "name": "Overdraw",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/overdraw.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "shader-complexity",
+      "name": "Shader complexity",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/shader-complexity.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "frame-budget",
+      "name": "Frame budget",
+      "category": "Unreal Engine / real-time",
+      "file": "terms/frame-budget.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "stl",
+      "name": "STL",
+      "category": "3D printing & CAD",
+      "file": "terms/stl.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "obj",
+      "name": "OBJ",
+      "category": "3D printing & CAD",
+      "file": "terms/obj.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "3mf",
+      "name": "3MF",
+      "category": "3D printing & CAD",
+      "file": "terms/3mf.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "step",
+      "name": "STEP",
+      "category": "3D printing & CAD",
+      "file": "terms/step.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "iges",
+      "name": "IGES",
+      "category": "3D printing & CAD",
+      "file": "terms/iges.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "solid-modeling",
+      "name": "Solid modeling",
+      "category": "3D printing & CAD",
+      "file": "terms/solid-modeling.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "parametric",
+      "name": "Parametric",
+      "category": "3D printing & CAD",
+      "file": "terms/parametric.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "draft-angle",
+      "name": "Draft angle",
+      "category": "3D printing & CAD",
+      "file": "terms/draft-angle.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "tolerance",
+      "name": "Tolerance",
+      "category": "3D printing & CAD",
+      "file": "terms/tolerance.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "clearance",
+      "name": "Clearance",
+      "category": "3D printing & CAD",
+      "file": "terms/clearance.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "interference-fit",
+      "name": "Interference fit",
+      "category": "3D printing & CAD",
+      "file": "terms/interference-fit.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "press-fit",
+      "name": "Press fit",
+      "category": "3D printing & CAD",
+      "file": "terms/press-fit.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "snap-fit",
+      "name": "Snap fit",
+      "category": "3D printing & CAD",
+      "file": "terms/snap-fit.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "living-hinge",
+      "name": "Living hinge",
+      "category": "3D printing & CAD",
+      "file": "terms/living-hinge.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "overhang",
+      "name": "Overhang",
+      "category": "3D printing & CAD",
+      "file": "terms/overhang.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "support-material",
+      "name": "Support material",
+      "category": "3D printing & CAD",
+      "file": "terms/support-material.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bridging",
+      "name": "Bridging",
+      "category": "3D printing & CAD",
+      "file": "terms/bridging.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "layer-height",
+      "name": "Layer height",
+      "category": "3D printing & CAD",
+      "file": "terms/layer-height.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "wall-count",
+      "name": "Wall count",
+      "category": "3D printing & CAD",
+      "file": "terms/wall-count.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "infill",
+      "name": "Infill",
+      "category": "3D printing & CAD",
+      "file": "terms/infill.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "orientation",
+      "name": "Orientation",
+      "category": "3D printing & CAD",
+      "file": "terms/orientation.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "slicer",
+      "name": "Slicer",
+      "category": "3D printing & CAD",
+      "file": "terms/slicer.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "g-code",
+      "name": "G-code",
+      "category": "3D printing & CAD",
+      "file": "terms/g-code.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "resin-trap",
+      "name": "Resin trap",
+      "category": "3D printing & CAD",
+      "file": "terms/resin-trap.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "asset",
+      "name": "Asset",
+      "category": "Pipeline, formats & production",
+      "file": "terms/asset.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "pipeline",
+      "name": "Pipeline",
+      "category": "Pipeline, formats & production",
+      "file": "terms/pipeline.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "high-poly",
+      "name": "High-poly",
+      "category": "Pipeline, formats & production",
+      "file": "terms/high-poly.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "low-poly",
+      "name": "Low-poly",
+      "category": "Pipeline, formats & production",
+      "file": "terms/low-poly.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "game-ready",
+      "name": "Game-ready",
+      "category": "Pipeline, formats & production",
+      "file": "terms/game-ready.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "bake",
+      "name": "Bake",
+      "category": "Pipeline, formats & production",
+      "file": "terms/bake.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "look-development-lookdev",
+      "name": "Look development / Lookdev",
+      "category": "Pipeline, formats & production",
+      "file": "terms/look-development-lookdev.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "wireframe",
+      "name": "Wireframe",
+      "category": "Pipeline, formats & production",
+      "file": "terms/wireframe.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "clay-render",
+      "name": "Clay render",
+      "category": "Pipeline, formats & production",
+      "file": "terms/clay-render.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "viewport",
+      "name": "Viewport",
+      "category": "Pipeline, formats & production",
+      "file": "terms/viewport.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "scene-inspection",
+      "name": "Scene inspection",
+      "category": "Pipeline, formats & production",
+      "file": "terms/scene-inspection.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "glb-gltf",
+      "name": "GLB / glTF",
+      "category": "Pipeline, formats & production",
+      "file": "terms/glb-gltf.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "fbx",
+      "name": "FBX",
+      "category": "Pipeline, formats & production",
+      "file": "terms/fbx.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "usd-usdz",
+      "name": "USD / USDZ",
+      "category": "Pipeline, formats & production",
+      "file": "terms/usd-usdz.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "alembic",
+      "name": "Alembic",
+      "category": "Pipeline, formats & production",
+      "file": "terms/alembic.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "dae",
+      "name": "DAE",
+      "category": "Pipeline, formats & production",
+      "file": "terms/dae.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "ply",
+      "name": "PLY",
+      "category": "Pipeline, formats & production",
+      "file": "terms/ply.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "blend-file",
+      "name": "Blend file",
+      "category": "Pipeline, formats & production",
+      "file": "terms/blend-file.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "uasset",
+      "name": ".uasset",
+      "category": "Pipeline, formats & production",
+      "file": "terms/uasset.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "umap",
+      "name": ".umap",
+      "category": "Pipeline, formats & production",
+      "file": "terms/umap.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "texture-resolution",
+      "name": "Texture resolution",
+      "category": "Pipeline, formats & production",
+      "file": "terms/texture-resolution.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "texel",
+      "name": "Texel",
+      "category": "Pipeline, formats & production",
+      "file": "terms/texel.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "mipmap",
+      "name": "Mipmap",
+      "category": "Pipeline, formats & production",
+      "file": "terms/mipmap.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "compression",
+      "name": "Compression",
+      "category": "Pipeline, formats & production",
+      "file": "terms/compression.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "lod-chain",
+      "name": "LOD chain",
+      "category": "Pipeline, formats & production",
+      "file": "terms/lod-chain.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "collision-mesh",
+      "name": "Collision mesh",
+      "category": "Pipeline, formats & production",
+      "file": "terms/collision-mesh.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "convex-hull",
+      "name": "Convex hull",
+      "category": "Pipeline, formats & production",
+      "file": "terms/convex-hull.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "socket",
+      "name": "Socket",
+      "category": "Pipeline, formats & production",
+      "file": "terms/socket.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "pivot",
+      "name": "Pivot",
+      "category": "Pipeline, formats & production",
+      "file": "terms/pivot.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "forward-axis",
+      "name": "Forward axis",
+      "category": "Pipeline, formats & production",
+      "file": "terms/forward-axis.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "up-axis",
+      "name": "Up axis",
+      "category": "Pipeline, formats & production",
+      "file": "terms/up-axis.md",
+      "sources": [
+        "prompt-md"
+      ]
+    },
+    {
+      "slug": "unit-scale",
+      "name": "Unit scale",
+      "category": "Pipeline, formats & production",
+      "file": "terms/unit-scale.md",
+      "sources": [
+        "prompt-md"
+      ]
+    }
   ],
   "workflows": [
-    {"slug": "snow-globe-9-keywords", "file": "workflows/snow-globe-9-keywords.md"},
-    {"slug": "jungle-16-keywords", "file": "workflows/jungle-16-keywords.md"}
+    {
+      "slug": "snow-globe-9-keywords",
+      "file": "workflows/snow-globe-9-keywords.md"
+    },
+    {
+      "slug": "jungle-16-keywords",
+      "file": "workflows/jungle-16-keywords.md"
+    },
+    {
+      "slug": "prompt-md-glossary",
+      "file": "workflows/prompt-md-glossary.md"
+    }
   ]
 }

@@ -16,3 +16,11 @@ Light shafts/god rays through a medium (fog, canopy), so beams of light become v
 
 ## Notes
 - Static renders: fake with translucent elongated beam geometry aligned to the light direction.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**Volumetric lighting** — visible light beams through fog or dust."  (section: Lighting, camera, and rendering)
+    Detail as written: visible light beams through fog or dust.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.

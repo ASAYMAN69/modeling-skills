@@ -1,0 +1,19 @@
+# LOD
+
+- **Category:** Geometry & form / topology
+- **Source:** sources/prompt-md-17949658284580534897.md — “Geometry and topology” (line 69)
+
+## What it does
+- level of detail; lower-poly versions used at distance in games.
+
+## Use it where
+- In the mesh-construction and topology stage, before shading and materials.
+
+## Prompt-ready phrasing
+> "lod — level of detail; lower-poly versions used at distance in games"
+
+## Source lines (verbatim)
+- "**LOD** — level of detail; lower-poly versions used at distance in games."
+
+## Notes
+- Harvested from the prompt-md glossary file (`sources/prompt-md-17949658284580534897.md`); source wording kept verbatim, not edited.

@@ -16,3 +16,11 @@ Light bouncing between surfaces (water → rock → canopy) instead of only dire
 
 ## Notes
 - The most "movie look" lighting step in set 2; name the bounce source and its target.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**Global illumination** — indirect light bouncing between surfaces."  (section: Lighting, camera, and rendering)
+    Detail as written: indirect light bouncing between surfaces.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
