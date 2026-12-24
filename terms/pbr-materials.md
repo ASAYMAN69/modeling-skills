@@ -24,3 +24,12 @@ Physically based materials: base color, roughness, and metalness tuned per surfa
   - "**PBR** — physically based rendering; a consistent model of how light interacts with surfaces.[^2]"  (section: UV, texturing, and materials)
     Detail as written: physically based rendering; a consistent model of how light interacts with surfaces.
 - The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
+
+## Additional source — Video 4: Banaras ghat (2026-12-24)
+
+- **Source file:** `sources/video4-banaras-transcript.txt`
+- **Source:** 0:00–20.98 segment (source-line excerpt stops before a garbled/truncated spot right after this sentence; see review file)
+- **Source lines (verbatim, Hindi kept as-is):**
+  - "तो add करते हैं PBR materials, इसे हर चीज light को अलग तरह reflect करती है"
+- **Context/gloss:** Everything reflects light differently (so stone looks like stone and wood like wood — the words right after are garbled in the transcript and are not relied on). Same meaning as the existing file.
+- Original source lines above are unchanged; Hindi wording kept exactly as transcribed (unclear spots are flagged in `reviews/review-2026-12-24-video4.md`, not corrected).

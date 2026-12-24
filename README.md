@@ -15,6 +15,7 @@ Generic keywords still look like a game. Keywords paired with a **specific fix o
 - [Snow globe — 9 keywords](workflows/snow-globe-9-keywords.md) — cumulative layering: form → surfaces → light → atmosphere → camera → post. Ends in "the movie look."
 - [Jungle — 16 keywords in two rounds](workflows/jungle-16-keywords.md) — round 1 generic terms, round 2 term+fix, and the rule above.
 - [Prompt-md glossary — brief Claude like a technical director](workflows/prompt-md-glossary.md) — the 12-part prompt formula (role → task → dimensions → topology → materials → lighting/camera → deliverable → verification render) behind the Claude/Blender videos, plus the full terminology harvest.
+- [Video 4 — Banaras ghat, 8 keywords](workflows/video4-banaras-8-keywords.md) — Hindi+English transcript; the same 8-step pipeline (form → materials → instancing → shadows → water → emissive → particles → post).
 
 ## Prompting rules
 
@@ -22,7 +23,7 @@ See [PROMPTING.md](PROMPTING.md) for the pipeline order, the job-assignment rule
 
 ## Term index
 
-**402 unique terms** — the original 24 (from 26 keyword occurrences across 2 source videos; ★ = appears in both videos) plus 378 harvested from the prompt-md glossary, the 3rd source. 12 of the original terms were also updated with new usage from that glossary instead of duplicated; 17 similar-but-not-the-same entries are flagged in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md) for clarification.
+**406 unique terms** — the original 24 (from 26 keyword occurrences across 2 source videos; ★ = appears in both videos), plus 378 harvested from the prompt-md glossary (3rd source), plus 4 from Video 4, Banaras ghat (4th source). 12 original terms were updated with new usage from the glossary and 6 terms were updated from Video 4 instead of duplicated; similar-but-not-the-same entries are flagged for clarification in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md) (17 items) and [reviews/review-2026-12-24-video4.md](reviews/review-2026-12-24-video4.md) (4 items).
 
 ### Geometry & form
 - [Bevel](terms/bevel.md) — rounds hard edges
@@ -458,6 +459,15 @@ Harvested from the 3rd source (`sources/prompt-md-17949658284580534897.md`); 12 
 - [Forward axis](terms/forward-axis.md)
 - [Up axis](terms/up-axis.md)
 - [Unit scale](terms/unit-scale.md)
+### Video 4 — Banaras ghat terms (4 new)
+
+Harvested from the 4th source (`sources/video4-banaras-transcript.txt`, Hindi+English). The video's other named keywords (procedural modeling, PBR materials, instancing, emissive lighting, particle systems, bloom) matched existing terms exactly and were updated in place. All 4 new terms below are flagged for clarification in the Video 4 review file.
+
+- [Shadow Mapping](terms/shadow-mapping.md) — checks where sunlight does not reach
+- [Water Shader](terms/water-shader.md) — fixes flat blue water: waves + reflections
+- [Post Processing](terms/post-processing.md) — the final-touch umbrella step
+- [Color Grading](terms/color-grading.md) — cinematic look over the whole scene
+
 ## Sources
 
 Raw timestamped transcripts (immutable originals):
@@ -465,6 +475,7 @@ Raw timestamped transcripts (immutable originals):
 - [Video 1 — Snow globe, 9 keywords](sources/video1-snow-globe-transcript.txt)
 - [Video 2 — Jungle, 16 keywords](sources/video2-jungle-transcript.txt)
 - [Prompt-md glossary — Claude/Blender terminology list](sources/prompt-md-17949658284580534897.md)
+- [Video 4 — Banaras ghat (Hindi+English transcript)](sources/video4-banaras-transcript.txt)
 
 New transcripts are added to `sources/`, extracted into `terms/`, and recorded as workflows — see [AGENTS.md](AGENTS.md).
 

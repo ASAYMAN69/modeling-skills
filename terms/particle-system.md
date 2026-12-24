@@ -24,3 +24,13 @@ Many small instanced elements (snow, spray, dust, rain, embers) that add motion,
   - "**Particle system** — many small elements controlled statistically."  (section: FX, simulation, and environment)
     Detail as written: many small elements controlled statistically.
 - The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
+
+## Additional source — Video 4: Banaras ghat (2026-12-24)
+
+- **Source file:** `sources/video4-banaras-transcript.txt`
+- **Source:** 38.98–55.34 segment + 55.34–74.70 segment
+- **Source lines (verbatim, Hindi kept as-is):**
+  - "पर आरती हो और धुआ ना हो, इसके लिए हैं particle systems"
+  - "जारों छोटे-छोटे particles मिलके बना देते हैं धुआ, चिंगारियां और फूनों की बारिश"
+- **Context/gloss:** Particle systems make the smoke, sparks, and the 'फूनों की बारिश' (last word unclear/garbled in transcript — kept verbatim, not relied on). The quantity word at the start is split across the segment boundary in the transcript ('हज' / 'जारों'). Same term as the existing file (plural 'systems' here).
+- Original source lines above are unchanged; Hindi wording kept exactly as transcribed (unclear spots are flagged in `reviews/review-2026-12-24-video4.md`, not corrected).

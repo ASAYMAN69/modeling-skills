@@ -44,4 +44,4 @@ Camera: shallow depth of field, background melts away. Bloom and warm color grad
 ```
 
 ## Term index
-All 402 terms live in [`terms/`](terms/) — one file per term with category, source line, "use it where", and prompt-ready phrasing (378 of them harvested from the prompt-md glossary, the 3rd source). Start with the [README index](README.md#term-index). 17 similar-but-not-the-same entries from that harvest are flagged for clarification in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md).
+All 406 terms live in [`terms/`](terms/) — one file per term with category, source line, "use it where", and prompt-ready phrasing (378 harvested from the prompt-md glossary, the 3rd source; 4 more from Video 4, Banaras ghat, the 4th source — that video adds no new prompting rule, only confirms the pipeline order above). Start with the [README index](README.md#term-index). Similar-but-not-the-same entries are flagged for clarification in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md) (17 items) and [reviews/review-2026-12-24-video4.md](reviews/review-2026-12-24-video4.md) (4 items).

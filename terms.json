@@ -4,7 +4,8 @@
   "sources": [
     "video1-snow-globe",
     "video2-jungle",
-    "prompt-md"
+    "prompt-md",
+    "video4-banaras"
   ],
   "terms": [
     {
@@ -32,7 +33,8 @@
       "category": "Construction method",
       "file": "terms/procedural-modeling.md",
       "sources": [
-        "video1"
+        "video1",
+        "video4"
       ]
     },
     {
@@ -42,7 +44,8 @@
       "file": "terms/pbr-materials.md",
       "sources": [
         "video1",
-        "prompt-md"
+        "prompt-md",
+        "video4"
       ]
     },
     {
@@ -60,7 +63,8 @@
       "category": "Lighting",
       "file": "terms/emissive-lighting.md",
       "sources": [
-        "video1"
+        "video1",
+        "video4"
       ]
     },
     {
@@ -82,7 +86,8 @@
       "sources": [
         "video1",
         "video2",
-        "prompt-md"
+        "prompt-md",
+        "video4"
       ]
     },
     {
@@ -2025,7 +2030,8 @@
       "category": "Lighting, camera & rendering",
       "file": "terms/bloom.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "video4"
       ]
     },
     {
@@ -2700,7 +2706,8 @@
       "category": "FX, simulation & environment",
       "file": "terms/instancing.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "video4"
       ]
     },
     {
@@ -3638,6 +3645,42 @@
       "sources": [
         "prompt-md"
       ]
+    },
+    {
+      "slug": "shadow-mapping",
+      "name": "Shadow Mapping",
+      "category": "Lighting / shadows",
+      "file": "terms/shadow-mapping.md",
+      "sources": [
+        "video4"
+      ]
+    },
+    {
+      "slug": "water-shader",
+      "name": "Water Shader",
+      "category": "Materials & surfaces / water shader",
+      "file": "terms/water-shader.md",
+      "sources": [
+        "video4"
+      ]
+    },
+    {
+      "slug": "post-processing",
+      "name": "Post Processing",
+      "category": "Post / look",
+      "file": "terms/post-processing.md",
+      "sources": [
+        "video4"
+      ]
+    },
+    {
+      "slug": "color-grading",
+      "name": "Color Grading",
+      "category": "Post / look",
+      "file": "terms/color-grading.md",
+      "sources": [
+        "video4"
+      ]
     }
   ],
   "workflows": [
@@ -3652,6 +3695,10 @@
     {
       "slug": "prompt-md-glossary",
       "file": "workflows/prompt-md-glossary.md"
+    },
+    {
+      "slug": "video4-banaras-8-keywords",
+      "file": "workflows/video4-banaras-8-keywords.md"
     }
   ]
 }
