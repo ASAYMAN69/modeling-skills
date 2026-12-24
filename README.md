@@ -21,7 +21,7 @@ See [PROMPTING.md](PROMPTING.md) for the pipeline order, the job-assignment rule
 
 ## Term index
 
-**23 unique terms** from 25 keyword occurrences across 2 source videos. Terms marked ★ appear in both videos.
+**24 unique terms** from 26 keyword occurrences across 2 source videos. Terms marked ★ appear in both videos.
 
 ### Geometry & form
 - [Bevel](terms/bevel.md) — rounds hard edges

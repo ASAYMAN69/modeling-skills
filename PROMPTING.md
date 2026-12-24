@@ -40,4 +40,4 @@ Camera: shallow depth of field, background melts away. Bloom and warm color grad
 ```
 
 ## Term index
-All 23 terms live in [`terms/`](terms/) — one file per term with category, source line, "use it where", and prompt-ready phrasing. Start with the [README index](README.md#term-index).
+All 24 terms live in [`terms/`](terms/) — one file per term with category, source line, "use it where", and prompt-ready phrasing. Start with the [README index](README.md#term-index).
