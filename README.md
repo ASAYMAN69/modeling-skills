@@ -16,6 +16,8 @@ Generic keywords still look like a game. Keywords paired with a **specific fix o
 - [Jungle — 16 keywords in two rounds](workflows/jungle-16-keywords.md) — round 1 generic terms, round 2 term+fix, and the rule above.
 - [Prompt-md glossary — brief Claude like a technical director](workflows/prompt-md-glossary.md) — the 12-part prompt formula (role → task → dimensions → topology → materials → lighting/camera → deliverable → verification render) behind the Claude/Blender videos, plus the full terminology harvest.
 - [Video 4 — Banaras ghat, 8 keywords](workflows/video4-banaras-8-keywords.md) — Hindi+English transcript; the same 8-step pipeline (form → materials → instancing → shadows → water → emissive → particles → post).
+- [Temple in the sky, 9 keywords](workflows/temple-sky-9-keywords.md) — transcript with 9 named keyword steps; 8 distinct names visible (user says 9), 2 existing terms updated, 7 ambiguous user terms saved separately + REVIEW_NEEDED.
+- [Ocean bear, 12 lines](workflows/ocean-bear-12-lines.md) — poetic/ambiguous keyword lines; 3 existing terms updated (roughness, ambient occlusion, soft shadows), 16 new files, all flagged REVIEW_NEEDED. The transcript has ~20 distinct lines, not 12 — kept every line and reported the mismatch.
 
 ## Prompting rules
 
@@ -23,7 +25,7 @@ See [PROMPTING.md](PROMPTING.md) for the pipeline order, the job-assignment rule
 
 ## Term index
 
-**406 unique terms** — the original 24 (from 26 keyword occurrences across 2 source videos; ★ = appears in both videos), plus 378 harvested from the prompt-md glossary (3rd source), plus 4 from Video 4, Banaras ghat (4th source). 12 original terms were updated with new usage from the glossary and 6 terms were updated from Video 4 instead of duplicated; similar-but-not-the-same entries are flagged for clarification in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md) (17 items) and [reviews/review-2026-12-24-video4.md](reviews/review-2026-12-24-video4.md) (4 items).
+**429 unique terms** — the original 24 (from 26 keyword occurrences across 2 source videos; ★ = appears in both videos), plus 378 harvested from the prompt-md glossary (3rd source), 4 from Video 4 (Banaras ghat, 4th source), 7 from the temple-in-the-sky transcript (5th source; 2 existing terms updated + 7 new ambiguous user terms), and 16 from the ocean bear transcript (6th source; 3 existing terms updated + 16 new ambiguous/poetic user terms). Similar-but-not-the-same entries are flagged for clarification in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md) (17), [reviews/review-2026-12-24-video4.md](reviews/review-2026-12-24-video4.md) (4), [reviews/review-2026-12-25-temple-sky.md](reviews/review-2026-12-25-temple-sky.md) (7), and [reviews/review-2026-12-25-ocean-bear.md](reviews/review-2026-12-25-ocean-bear.md) (16).
 
 ### Geometry & form
 - [Bevel](terms/bevel.md) — rounds hard edges
@@ -468,6 +470,34 @@ Harvested from the 4th source (`sources/video4-banaras-transcript.txt`, Hindi+En
 - [Post Processing](terms/post-processing.md) — the final-touch umbrella step
 - [Color Grading](terms/color-grading.md) — cinematic look over the whole scene
 
+### Temple in the sky + ocean bear terms (23 new)
+
+Harvested from the two transcripts on 2026-12-25. The other named keywords matched existing terms exactly and were updated in place. All new files are ambiguous/poetic user terms and are flagged in the review files.
+
+- [Silent Distance Fields](terms/silent-distance-fields.md) — smooth lumps → rocky cliffs
+- [Instanced Hurry](terms/instanced-hurry.md) — real trees/grass/ivy
+- [Ball Dressing](terms/ball-dressing.md) — lips/flags/people
+- [Flowmax](terms/flowmax.md) — blue strip → waterfall
+- [Global Regulation](terms/global-regulation.md) — subway + truncated "soft..."
+- [Godwaves](terms/godwaves.md) — sunlight streaming past (truncated)
+- [Volumetric Clouds](terms/volumetric-clouds.md) — cotton balls → real clouds
+- [Procedural Noise](terms/procedural-noise.md) — ocean bear step 1
+- [The Flat Fear (flat-to-sand)](terms/flat-to-sand.md) — flat base → sand
+- [Smooth Breath](terms/smooth-breath.md) — smooth + real cracks
+- [Last Shines / Last Stays Dull](terms/shine-vs-dull.md) — glossy vs matte
+- [Some Surface Scattered](terms/surface-scattering.md) — partial scattering
+- [One Closed for the Jellyfish](terms/jellyfish-closed-surface.md) — unclear
+- [Planner of Fractions](terms/planner-of-fractions.md) — unclear
+- [The Dark Pool Becomes a Mirror](terms/dark-pool-mirror.md) — mirror water
+- [Water Plastics](terms/water-plastics.md) — unclear
+- [Sunlight Ripples Across the Seabird](terms/seabird-ripples.md) — ripples on bird
+- [For No Wind Light](terms/no-wind-light.md) — windless light
+- [Every Edge Pats](terms/every-edge-pats.md) — unclear
+- [The Electric Fog](terms/electric-fog.md) — fog + "deep" feel
+- [Emissive Blood](terms/emissive-blood.md) — emissive glow
+- [This Is Tornado](terms/tornado.md) — unclear
+- [Sound Game](terms/sound-game.md) — unclear + planner swap
+
 ## Sources
 
 Raw timestamped transcripts (immutable originals):
@@ -476,6 +506,8 @@ Raw timestamped transcripts (immutable originals):
 - [Video 2 — Jungle, 16 keywords](sources/video2-jungle-transcript.txt)
 - [Prompt-md glossary — Claude/Blender terminology list](sources/prompt-md-17949658284580534897.md)
 - [Video 4 — Banaras ghat (Hindi+English transcript)](sources/video4-banaras-transcript.txt)
+- [Temple in the sky (transcript)](sources/temple-sky-transcript.txt)
+- [Ocean bear (transcript)](sources/ocean-bear-transcript.txt)
 
 New transcripts are added to `sources/`, extracted into `terms/`, and recorded as workflows — see [AGENTS.md](AGENTS.md).
 

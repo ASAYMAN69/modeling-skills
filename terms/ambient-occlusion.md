@@ -26,3 +26,12 @@ Darkens occluded areas — cracks, crevices, contact seams — grounding objects
   - "**Ambient occlusion** — contact darkening that grounds objects."  (section: Lighting, camera, and rendering)
     Detail as written: contact darkening that grounds objects.
 - The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
+
+## Additional source — Ocean bear transcript (2026-12-25)
+
+- **Source file:** `sources/ocean-bear-transcript.txt`
+- **Source:** Ocean bear transcript, step 5
+- **Source line (verbatim, kept exactly as written):**
+  - "Ambient inclusion. Every gap gets depth."
+- **Context/gloss:** Fifth keyword: ambient occlusion/ambient inclusion, with the effect that gaps get depth. Same concept as the saved ambient-occlusion term (darkening in crevices).
+- Original source lines above are unchanged. The user's wording is often poetic/non-standard; ambiguous lines are flagged in `reviews/review-2026-12-25-ocean-bear.md`, not silently renamed.

@@ -1,11 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sources": [
     "video1-snow-globe",
     "video2-jungle",
     "prompt-md",
-    "video4-banaras"
+    "video4-banaras",
+    "temple-sky",
+    "ocean-bear"
   ],
   "terms": [
     {
@@ -34,7 +36,8 @@
       "file": "terms/procedural-modeling.md",
       "sources": [
         "video1",
-        "video4"
+        "video4",
+        "temple-sky"
       ]
     },
     {
@@ -75,7 +78,8 @@
       "sources": [
         "video1",
         "video2",
-        "prompt-md"
+        "prompt-md",
+        "ocean-bear"
       ]
     },
     {
@@ -87,7 +91,8 @@
         "video1",
         "video2",
         "prompt-md",
-        "video4"
+        "video4",
+        "temple-sky"
       ]
     },
     {
@@ -172,7 +177,8 @@
       "file": "terms/ambient-occlusion.md",
       "sources": [
         "video2",
-        "prompt-md"
+        "prompt-md",
+        "ocean-bear"
       ]
     },
     {
@@ -1508,7 +1514,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/roughness.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "ocean-bear"
       ]
     },
     {
@@ -3681,6 +3688,213 @@
       "sources": [
         "video4"
       ]
+    },
+    {
+      "slug": "silent-distance-fields",
+      "name": "Silent Distance Fields",
+      "category": "Geometry detail / surface",
+      "file": "terms/silent-distance-fields.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "instanced-hurry",
+      "name": "Instanced Hurry",
+      "category": "Vegetation / procedural growth",
+      "file": "terms/instanced-hurry.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "ball-dressing",
+      "name": "Ball Dressing",
+      "category": "Detail / props",
+      "file": "terms/ball-dressing.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "flowmax",
+      "name": "Flowmax",
+      "category": "Water / motion",
+      "file": "terms/flowmax.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "global-regulation",
+      "name": "Global Regulation",
+      "category": "Pipeline / production",
+      "file": "terms/global-regulation.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "godwaves",
+      "name": "Godwaves",
+      "category": "Lighting / atmosphere",
+      "file": "terms/godwaves.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "volumetric-clouds",
+      "name": "Volumetric Clouds",
+      "category": "Atmosphere / clouds",
+      "file": "terms/volumetric-clouds.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "procedural-noise",
+      "name": "Procedural Noise",
+      "category": "Materials & surfaces / texture",
+      "file": "terms/procedural-noise.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "flat-to-sand",
+      "name": "The Flat Fear (flat-to-sand transition)",
+      "category": "Geometry detail / surface",
+      "file": "terms/flat-to-sand.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "smooth-breath",
+      "name": "Smooth Breath",
+      "category": "Geometry detail / surface",
+      "file": "terms/smooth-breath.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "shine-vs-dull",
+      "name": "Last Shines / Last Stays Dull",
+      "category": "Materials / surface finish",
+      "file": "terms/shine-vs-dull.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "surface-scattering",
+      "name": "Some Surface Scattered",
+      "category": "Materials & surfaces",
+      "file": "terms/surface-scattering.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "jellyfish-closed-surface",
+      "name": "One Closed for the Jellyfish",
+      "category": "Geometry detail / surface",
+      "file": "terms/jellyfish-closed-surface.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "planner-of-fractions",
+      "name": "Planner of Fractions",
+      "category": "Pipeline / production",
+      "file": "terms/planner-of-fractions.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "dark-pool-mirror",
+      "name": "The Dark Pool Becomes a Mirror",
+      "category": "Materials & surfaces / reflection",
+      "file": "terms/dark-pool-mirror.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "water-plastics",
+      "name": "Water Plastics",
+      "category": "Materials / surface",
+      "file": "terms/water-plastics.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "seabird-ripples",
+      "name": "Sunlight Ripples Across the Seabird",
+      "category": "Lighting / camera",
+      "file": "terms/seabird-ripples.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "no-wind-light",
+      "name": "For No Wind Light",
+      "category": "Lighting / atmosphere",
+      "file": "terms/no-wind-light.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "every-edge-pats",
+      "name": "Every Edge Pats",
+      "category": "Geometry detail / surface",
+      "file": "terms/every-edge-pats.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "electric-fog",
+      "name": "The Electric Fog",
+      "category": "FX / atmosphere",
+      "file": "terms/electric-fog.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "emissive-blood",
+      "name": "Emissive Blood",
+      "category": "Lighting / materials",
+      "file": "terms/emissive-blood.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "tornado",
+      "name": "This Is Tornado",
+      "category": "FX / atmosphere",
+      "file": "terms/tornado.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "sound-game",
+      "name": "Sound Game",
+      "category": "Post / look",
+      "file": "terms/sound-game.md",
+      "sources": [
+        "ocean-bear"
+      ]
     }
   ],
   "workflows": [
@@ -3699,6 +3913,14 @@
     {
       "slug": "video4-banaras-8-keywords",
       "file": "workflows/video4-banaras-8-keywords.md"
+    },
+    {
+      "slug": "temple-sky-9-keywords",
+      "file": "workflows/temple-sky-9-keywords.md"
+    },
+    {
+      "slug": "ocean-bear-12-lines",
+      "file": "workflows/ocean-bear-12-lines.md"
     }
   ]
 }
