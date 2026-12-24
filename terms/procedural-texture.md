@@ -18,3 +18,11 @@ Algorithmically generated surface detail (wood grain, stone variation, rust) ins
 ## Notes
 - Distinct from [procedural modeling](procedural-modeling.md): texture = surface appearance, modeling = geometry construction.
 - In Sculta, approximate with layered geometry (planks/logs) + PBR roughness variation.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**Procedural texture** — texture generated mathematically rather than painted."  (section: UV, texturing, and materials)
+    Detail as written: texture generated mathematically rather than painted.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.

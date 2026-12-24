@@ -16,3 +16,11 @@ Many small instanced elements (snow, spray, dust, rain, embers) that add motion,
 ## Notes
 - Always name *what the particles are* and *where they are concentrated* — "particles" alone is too vague.
 - In Sculta: scatter many small instanced spheres; vary size/brightness for depth.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**Particle system** — many small elements controlled statistically."  (section: FX, simulation, and environment)
+    Detail as written: many small elements controlled statistically.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.

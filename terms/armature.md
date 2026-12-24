@@ -1,0 +1,19 @@
+# Armature
+
+- **Category:** Rigging & animation
+- **Source:** sources/prompt-md-17949658284580534897.md — “Rigging and animation” (line 286)
+
+## What it does
+- Blender's skeleton object.
+
+## Use it where
+- In the rigging and animation stage, once the model needs to deform or move.
+
+## Prompt-ready phrasing
+> "armature — Blender's skeleton object"
+
+## Source lines (verbatim)
+- "**Armature** — Blender's skeleton object."
+
+## Notes
+- Harvested from the prompt-md glossary file (`sources/prompt-md-17949658284580534897.md`); source wording kept verbatim, not edited.

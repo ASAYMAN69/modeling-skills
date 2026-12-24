@@ -16,3 +16,13 @@ Darkens occluded areas — cracks, crevices, contact seams — grounding objects
 
 ## Notes
 - Sculta's renderer already does SSAO-lite; still name it in prompts for other engines.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**Ambient occlusion (AO)** — darkening in crevices where light is trapped."  (section: UV, texturing, and materials)
+    Detail as written: darkening in crevices where light is trapped.
+  - "**Ambient occlusion** — contact darkening that grounds objects."  (section: Lighting, camera, and rendering)
+    Detail as written: contact darkening that grounds objects.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.

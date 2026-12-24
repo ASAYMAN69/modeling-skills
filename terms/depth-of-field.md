@@ -16,3 +16,11 @@ Shallow focus: the subject stays sharp while near/far background blurs, directin
 
 ## Notes
 - Sculta has no DOF post-processing; emulate by making distant background elements larger, lower-detail, and desaturated so the subject pops.
+
+## Additional source — prompt-md glossary (2026-12-24)
+
+- **Source file:** `sources/prompt-md-17949658284580534897.md`
+- **Source lines (verbatim):**
+  - "**Depth of field (DOF)** — blur based on distance from the focal plane."  (section: Lighting, camera, and rendering)
+    Detail as written: blur based on distance from the focal plane.
+- The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
