@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "updated": "2026-12-24",
+  "sources": ["video1-snow-globe", "video2-jungle"],
+  "terms": [
+    {"slug": "bevel", "name": "Bevel", "category": "Geometry / form", "file": "terms/bevel.md", "sources": ["video1"]},
+    {"slug": "subdivision", "name": "Subdivision", "category": "Geometry / form", "file": "terms/subdivision.md", "sources": ["video1"]},
+    {"slug": "procedural-modeling", "name": "Procedural Modeling", "category": "Construction method", "file": "terms/procedural-modeling.md", "sources": ["video1"]},
+    {"slug": "pbr-materials", "name": "PBR Materials", "category": "Materials / shading", "file": "terms/pbr-materials.md", "sources": ["video1"]},
+    {"slug": "glass-transmission", "name": "Glass Transmission", "category": "Materials / light transport", "file": "terms/glass-transmission.md", "sources": ["video1"]},
+    {"slug": "emissive-lighting", "name": "Emissive Lighting", "category": "Lighting", "file": "terms/emissive-lighting.md", "sources": ["video1"]},
+    {"slug": "soft-shadows", "name": "Soft Shadows", "category": "Lighting / grounding", "file": "terms/soft-shadows.md", "sources": ["video1", "video2"]},
+    {"slug": "particle-system", "name": "Particle System", "category": "Effects / atmosphere", "file": "terms/particle-system.md", "sources": ["video1", "video2"]},
+    {"slug": "depth-of-field", "name": "Depth of Field", "category": "Camera / optics", "file": "terms/depth-of-field.md", "sources": ["video1"]},
+    {"slug": "bloom-color-grading", "name": "Bloom and Color Grading", "category": "Post / look", "file": "terms/bloom-color-grading.md", "sources": ["video1"]},
+    {"slug": "displacement-mapping", "name": "Displacement Mapping", "category": "Geometry detail / surface", "file": "terms/displacement-mapping.md", "sources": ["video2"]},
+    {"slug": "procedural-texture", "name": "Procedural Texture", "category": "Materials / surface detail", "file": "terms/procedural-texture.md", "sources": ["video2"]},
+    {"slug": "alpha-mask", "name": "Alpha Mask", "category": "Transparency / cutout", "file": "terms/alpha-mask.md", "sources": ["video2"]},
+    {"slug": "fractal-tree", "name": "Fractal Tree", "category": "Vegetation / procedural growth", "file": "terms/fractal-tree.md", "sources": ["video2"]},
+    {"slug": "planar-reflection", "name": "Planar Reflection", "category": "Reflection / water", "file": "terms/planar-reflection.md", "sources": ["video2"]},
+    {"slug": "flow-map-distortion", "name": "Flow Map Distortion", "category": "Water / motion", "file": "terms/flow-map-distortion.md", "sources": ["video2"]},
+    {"slug": "ambient-occlusion", "name": "Ambient Occlusion", "category": "Lighting / contact detail", "file": "terms/ambient-occlusion.md", "sources": ["video2"]},
+    {"slug": "volumetric-lighting", "name": "Volumetric Lighting", "category": "Lighting / atmosphere", "file": "terms/volumetric-lighting.md", "sources": ["video2"]},
+    {"slug": "poisson-disc-sampling", "name": "Poisson Disc Sampling", "category": "Scattering / distribution", "file": "terms/poisson-disc-sampling.md", "sources": ["video2"]},
+    {"slug": "texture-splatting", "name": "Texture Splatting", "category": "Materials / blending", "file": "terms/texture-splatting.md", "sources": ["video2"]},
+    {"slug": "turbulence-texture", "name": "Turbulence Texture", "category": "Materials / flow detail", "file": "terms/turbulence-texture.md", "sources": ["video2"]},
+    {"slug": "edgewear", "name": "Edgewear", "category": "Wear / detail", "file": "terms/edgewear.md", "sources": ["video2"]},
+    {"slug": "subsurface-scattering", "name": "Subsurface Scattering", "category": "Materials / light transport", "file": "terms/subsurface-scattering.md", "sources": ["video2"]},
+    {"slug": "global-illumination", "name": "Global Illumination", "category": "Lighting", "file": "terms/global-illumination.md", "sources": ["video2"]}
+  ],
+  "workflows": [
+    {"slug": "snow-globe-9-keywords", "file": "workflows/snow-globe-9-keywords.md"},
+    {"slug": "jungle-16-keywords", "file": "workflows/jungle-16-keywords.md"}
+  ]
+}

@@ -1,0 +1,28 @@
+[  0.00-  2.34] I asked AI for a jungle. I got origami.
+[  2.64-  5.38] I tried 16 prompt keywords, one per agent.
+[  5.58-  7.46] Displacement mapping broke up the cliffs.
+[  7.66-  9.88] Procedural texture gave the bridge wood grain.
+[ 10.08- 12.02] Alpha mask cut slits in the leaves.
+[ 12.24- 13.90] Fractal tree filled in the canopy.
+[ 14.24- 16.18] Soft shadows fell across the planks.
+[ 16.42- 18.26] Planar reflection mirrored the gorge.
+[ 18.54- 21.32] Flow map distortion turned strips into rushing water.
+[ 21.50- 23.26] A particle system kicked up spray.
+[ 23.58- 25.46] Ambient occlusion darkened the cracks.
+[ 25.70- 28.56] Volumetric lighting lets sunlight stream through the trees.
+[ 28.56- 30.06] It still looked like a game.
+[ 30.42- 32.92] So, I paired each term with a specific fix.
+[ 33.06- 35.84] Poisson disc sampling scattered ferns along the banks.
+[ 36.02- 38.44] Texture splatting blended moss into limestone.
+[ 38.62- 41.24] Turbulence texture broke the waterfall into strands.
+[ 41.52- 43.78] Edgeware chipped the planks and frayed the ropes.
+[ 44.08- 46.54] Subsurface scattering let the sunlight through the leaves.
+[ 46.74- 49.16] Global illumination bounced light off the water.
+[ 49.34- 50.58] Give each keyword a job.
+[ 50.76- 52.76] Tell the AI exactly where to use it.
+[ 52.86- 55.18] Comment jungle and I'll DM you the full guide.
+
+PLAIN:
+I asked AI for a jungle. I got origami. I tried 16 prompt keywords, one per agent. Displacement mapping broke up the cliffs. Procedural texture gave the bridge wood grain. Alpha mask cut slits in the leaves. Fractal tree filled in the canopy. Soft shadows fell across the planks. Planar reflection mirrored the gorge. Flow map distortion turned strips into rushing water. A particle system kicked up spray. Ambient occlusion darkened the cracks. Volumetric lighting lets sunlight stream through the trees. It still looked like a game. So, I paired each term with a specific fix. Poisson disc sampling scattered ferns along the banks. Texture splatting blended moss into limestone. Turbulence texture broke the waterfall into strands. Edgeware chipped the planks and frayed the ropes. Subsurface scattering let the sunlight through the leaves. Global illumination bounced light off the water. Give each keyword a job. Tell the AI exactly where to use it. Comment jungle and I'll DM you the full guide.
+
+Source: Whisper large-v3-turbo transcription of uploaded video "Why does your AI scene still look like a video game when you asked for photorealism..." (55.7s). 16 keywords in two rounds; last three lines are the core rule. Transcript spells one term "Edgeware" — filed as edgewear.

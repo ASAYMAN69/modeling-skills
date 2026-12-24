@@ -1,0 +1,13 @@
+[  0.00-  6.48] Ask AI for a snow globe, and you get this. Pretty ugly, right? Now watch what nine keywords can do.
+[  7.22- 13.84] Bevel and subdivision. Sharp blocks turn smooth and round. Procedural modeling. The box becomes a
+[ 13.84- 20.46] log cabin built piece by piece. PBR materials. Now wood looks like wood, and metal shines like
+[ 20.46- 26.38] metal. Glass transmission. The plastic ball becomes real glass that bends the light. Emissive
+[ 26.38- 32.18] lighting. Turn off the sun, and somebody is home. Soft shadows. Now it really sits on the table.
+[ 32.68- 38.60] Particle system. Give it a shake, and it snows. Depth of field. The background melts away, and your eye
+[ 38.60- 44.94] goes to the globe. Bloom and color grading. And that is the movie look. From this to this.
+[ 45.14- 46.34] What should we build next?
+
+PLAIN:
+Ask AI for a snow globe, and you get this. Pretty ugly, right? Now watch what nine keywords can do. Bevel and subdivision. Sharp blocks turn smooth and round. Procedural modeling. The box becomes a log cabin built piece by piece. PBR materials. Now wood looks like wood, and metal shines like metal. Glass transmission. The plastic ball becomes real glass that bends the light. Emissive lighting. Turn off the sun, and somebody is home. Soft shadows. Now it really sits on the table. Particle system. Give it a shake, and it snows. Depth of field. The background melts away, and your eye goes to the globe. Bloom and color grading. And that is the movie look. From this to this. What should we build next?
+
+Source: Whisper large-v3-turbo transcription of uploaded video "Same snow globe. 9 keywords later, it looks like a movie. Make it realistic tells AI almost not.mp4" (48.3s). Keywords in order: bevel, subdivision, procedural modeling, PBR materials, glass transmission, emissive lighting, soft shadows, particle system, depth of field, bloom and color grading.
