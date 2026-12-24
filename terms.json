@@ -8,7 +8,8 @@
     "video4-banaras",
     "temple-sky",
     "ocean-bear",
-    "unreal-glossary"
+    "unreal-glossary",
+    "realism-keywords"
   ],
   "terms": [
     {
@@ -4682,6 +4683,78 @@
       "sources": [
         "unreal-glossary"
       ]
+    },
+    {
+      "slug": "darkness",
+      "name": "Darkness",
+      "category": "Lighting / atmosphere",
+      "file": "terms/darkness.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "light",
+      "name": "Light",
+      "category": "Lighting",
+      "file": "terms/light.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "heads-falling",
+      "name": "Heads Falling",
+      "category": "Animation / motion",
+      "file": "terms/heads-falling.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "things-fade",
+      "name": "Things Fade",
+      "category": "Materials / transparency",
+      "file": "terms/things-fade.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "shower",
+      "name": "Shower",
+      "category": "FX / particles",
+      "file": "terms/shower.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "thinkers",
+      "name": "Thinkers",
+      "category": "Unclear / context",
+      "file": "terms/thinkers.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "your-eye",
+      "name": "Your Eye Knows What I Am",
+      "category": "Camera / viewer",
+      "file": "terms/your-eye.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "comment-milkshake",
+      "name": "Comment Milkshake",
+      "category": "Prompt / delivery instruction",
+      "file": "terms/comment-milkshake.md",
+      "sources": [
+        "realism-keywords"
+      ]
     }
   ],
   "workflows": [
@@ -4712,6 +4785,10 @@
     {
       "slug": "unreal-tech-art-brief",
       "file": "workflows/unreal-tech-art-brief.md"
+    },
+    {
+      "slug": "realism-eight-keywords",
+      "file": "workflows/realism-eight-keywords.md"
     }
   ]
 }
