@@ -32,6 +32,10 @@ Bloom/grading/DOF cannot rescue blocky geometry. They are the final two steps.
 
 From the Claude/Blender workflow in the 3rd source: don't just name the object and keywords. Give the brief a studio would give: role, task, use case, style, real-world dimensions, construction method, topology rules (quad-dominant, edge flow, no n-gons, manifold), detail hierarchy (primary → secondary → tertiary), materials as PBR values, lighting/camera (key/fill/rim, focal length), deliverable (format + poly budget), and verification (render front/side/three-quarter after each pass and inspect before continuing). Work in passes: blockout → real shapes → bevel → materials/lighting. Full formula: [workflows/prompt-md-glossary.md](workflows/prompt-md-glossary.md).
 
+## Rule 7 — Use the Unreal/technical-art vocabulary layer when the target is real-time production
+
+For Unreal/technical-art briefs, use the production-vocabulary terms (World Partition/HLOD/streaming, Lumen vs baked lighting, VSM/CSM, SSR vs ray-traced reflections, ORM/mask maps, Control Rig vs IK/FK, Nanite/LOD/draw-call budgets, Niagara/Chaos, etc.). The full list is in `terms/` (147 entries tagged `unreal-glossary`) and the six ready-to-use blocks are in [workflows/unreal-tech-art-brief.md](workflows/unreal-tech-art-brief.md). Version-specific behavior (Lumen, Lightmass, Nanite, VSM, DLSS/FSR/TSR) is flagged in term notes rather than assumed.
+
 ## Template — keyword-stacked prompt
 
 ```

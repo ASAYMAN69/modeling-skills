@@ -18,6 +18,7 @@ Generic keywords still look like a game. Keywords paired with a **specific fix o
 - [Video 4 — Banaras ghat, 8 keywords](workflows/video4-banaras-8-keywords.md) — Hindi+English transcript; the same 8-step pipeline (form → materials → instancing → shadows → water → emissive → particles → post).
 - [Temple in the sky, 9 keywords](workflows/temple-sky-9-keywords.md) — transcript with 9 named keyword steps; 8 distinct names visible (user says 9), 2 existing terms updated, 7 ambiguous user terms saved separately + REVIEW_NEEDED.
 - [Ocean bear, 12 lines](workflows/ocean-bear-12-lines.md) — poetic/ambiguous keyword lines; 3 existing terms updated (roughness, ambient occlusion, soft shadows), 16 new files, all flagged REVIEW_NEEDED. The transcript has ~20 distinct lines, not 12 — kept every line and reported the mismatch.
+- [Unreal / technical-art brief — six prompt blocks](workflows/unreal-tech-art-brief.md) — the user's World / Lighting / Look / Animation / Performance / Deliverable blocks plus the full 149-term vocabulary grouped by block.
 
 ## Prompting rules
 
@@ -25,7 +26,7 @@ See [PROMPTING.md](PROMPTING.md) for the pipeline order, the job-assignment rule
 
 ## Term index
 
-**429 unique terms** — the original 24 (from 26 keyword occurrences across 2 source videos; ★ = appears in both videos), plus 378 harvested from the prompt-md glossary (3rd source), 4 from Video 4 (Banaras ghat, 4th source), 7 from the temple-in-the-sky transcript (5th source; 2 existing terms updated + 7 new ambiguous user terms), and 16 from the ocean bear transcript (6th source; 3 existing terms updated + 16 new ambiguous/poetic user terms). Similar-but-not-the-same entries are flagged for clarification in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md) (17), [reviews/review-2026-12-24-video4.md](reviews/review-2026-12-24-video4.md) (4), [reviews/review-2026-12-25-temple-sky.md](reviews/review-2026-12-25-temple-sky.md) (7), and [reviews/review-2026-12-25-ocean-bear.md](reviews/review-2026-12-25-ocean-bear.md) (16).
+**509 unique terms** — the original 24 (from 26 keyword occurrences across 2 source videos; ★ = appears in both videos), plus 378 harvested from the prompt-md glossary (3rd source), 4 from Video 4 (Banaras ghat, 4th source), 7 from the temple-in-the-sky transcript (5th source; 2 existing terms updated + 7 new ambiguous user terms), and 16 from the ocean bear transcript (6th source; 3 existing terms updated + 16 new ambiguous/poetic user terms). Similar-but-not-the-same entries are flagged for clarification in [reviews/review-2026-12-24-prompt-md.md](reviews/review-2026-12-24-prompt-md.md) (17), [reviews/review-2026-12-24-video4.md](reviews/review-2026-12-24-video4.md) (4), [reviews/review-2026-12-25-temple-sky.md](reviews/review-2026-12-25-temple-sky.md) (7), and [reviews/review-2026-12-25-ocean-bear.md](reviews/review-2026-12-25-ocean-bear.md) (16). The Unreal/technical-art glossary (7th source, user-provided list) added 66 upgraded existing entries and 81 new term files (147 distinct terms; 2 duplicates were merged back into existing files).
 
 ### Geometry & form
 - [Bevel](terms/bevel.md) — rounds hard edges

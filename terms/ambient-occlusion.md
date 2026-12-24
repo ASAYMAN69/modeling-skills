@@ -35,3 +35,11 @@ Darkens occluded areas — cracks, crevices, contact seams — grounding objects
   - "Ambient inclusion. Every gap gets depth."
 - **Context/gloss:** Fifth keyword: ambient occlusion/ambient inclusion, with the effect that gaps get depth. Same concept as the saved ambient-occlusion term (darkening in crevices).
 - Original source lines above are unchanged. The user's wording is often poetic/non-standard; ambiguous lines are flagged in `reviews/review-2026-12-25-ocean-bear.md`, not silently renamed.
+
+## Additional source — Unreal / technical-art glossary (2026-12-25)
+
+- **Source:** User-provided terminology list (`AGENTS/TASKS/modeling-unreal-glossary.md`), section: Lighting and global illumination
+- **User's definition (verbatim):**
+  - "darkening in creases and cavities."
+- **What it changes for a brief:** Clarifies the existing term with the user's Unreal-specific definition.
+- Original source lines above are unchanged. This entry upgrades the existing term with the user's Unreal-specific definition; nothing was deleted.
