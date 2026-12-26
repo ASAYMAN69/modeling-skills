@@ -1,0 +1,89 @@
+ambientCG — ambientcg.com
+=========================
+
+Page title: ambientCG - Free Textures, HDRIs and Models
+Description: "Free 3D Assets Never Looked This Good! Get 2000+ PBR Materials, HDRIs and more for free under the CC0 Public Domain license."
+Saved: /mnt/ee/aprojects/experiments/ambientcg/index.html (raw HTML), index.md (readable text/markdown), summary.txt (this file)
+
+What the site is
+----------------
+ambientCG is one of the largest free libraries of physically based rendering (PBR) assets for 3D art, architectural visualization, game development, VFX, and more. It was started in 2018 to share freely usable 3D textures because the site owner was frustrated by other platforms' restrictive licensing. Everything is released under the Creative Commons CC0 license: free to use, remix, and redistribute, including commercially, without attribution. The site reports over 5,000,000 monthly downloads to hundreds of thousands of artists, students, and educators. It is run by one person and can be supported via Patreon or Ko-fi (patrons get ad-free browsing, early access, and other perks).
+
+Main categories and resources (with links)
+-----------------------------------------
+- All Assets — https://ambientcg.com/list
+- PBR Surfaces (materials, decals, atlases) — https://ambientcg.com/list?type=material,atlas,decal
+- Environments (HDRIs and HDRI elements) — https://ambientcg.com/list?type=hdri,hdri-element
+- Substances — https://ambientcg.com/list?type=substance
+- 3D Assets (models and terrain) — https://ambientcg.com/list?type=3d-model,terrain
+
+Surfaces subcategories:
+- Metal — https://ambientcg.com/list?category=Metal
+- Facades (newest) — https://ambientcg.com/list?category=Facade,FacadeSubstance&sort=latest
+- Fabric and Leather — https://ambientcg.com/list?category=Fabric,Leather
+- Onyx — https://ambientcg.com/list?category=Onyx,OnyxSubstance
+- Paving Stones — https://ambientcg.com/list?category=PavingStones
+- Ground & Sand — https://ambientcg.com/list?category=Ground
+- Rocks — https://ambientcg.com/list?category=Rocks
+- Ice & Snow — https://ambientcg.com/list?category=Ice,Snow
+- Tiles — https://ambientcg.com/list?category=Tiles
+
+Special collections/pages:
+- Blender Conference 2025 — https://ambientcg.com/list?collection=bcon25
+- Gallery — https://ambientcg.com/gallery
+- Help & Documentation — https://docs.ambientcg.com
+- License — https://docs.ambientcg.com/license
+- Supporter Login — https://ambientcg.com/activate
+
+Asset counts (from the site's v3 API, checked today):
+- Materials: 2,075
+- HDRIs: 441
+- Substances: 214
+- Decals: 127
+- Atlases: 61
+- 3D models: 34
+- Plain images: 9
+- Terrains: 5
+- Brushes: 5
+- HDRI elements: 4
+- Total: 2,975 assets
+
+Downloadable assets
+-------------------
+All assets are downloadable by the user from the site (asset pages or the API) as ZIP archives, typically at 1K, 2K, 4K, 8K, 12K, and 16K resolutions. Materials are usually JPG (sometimes PNG); HDRIs are EXR/HDR; 3D models come in various formats/quality levels. Direct download URLs have the form:
+  https://ambientcg.com/get?file=<ASSET>_<RESOLUTION>-<FORMAT>.zip
+
+Examples retrieved from the API (metadata only — none of these files were downloaded):
+- Metal064 (material, JPG maps):
+  - 1K-JPG.zip — 6,900,217 bytes (~6.6 MiB)
+    https://ambientcg.com/get?file=Metal064_1K-JPG.zip
+  - 2K-JPG.zip — 24,034,978 bytes (~22.9 MiB)
+    https://ambientcg.com/get?file=Metal064_2K-JPG.zip
+  - 4K-JPG.zip — 98,740,196 bytes (~94.2 MiB)
+    https://ambientcg.com/get?file=Metal064_4K-JPG.zip
+- NightEnvironmentHDRI012 (HDRI):
+  - 1K.zip — 3,777,879 bytes (~3.6 MiB)
+  - 2K.zip — 10,025,684 bytes (~9.6 MiB)
+  - 4K.zip — 34,978,686 bytes (~33.4 MiB)
+  - 8K.zip — 133,169,111 bytes (~127 MiB)
+  - 12K.zip — 287,236,885 bytes (~274 MiB)
+  - 16K.zip — 514,189,499 bytes (~490 MiB)
+  URLs follow https://ambientcg.com/get?file=NightEnvironmentHDRI012_<res>.zip
+- 3DApple002 (3D model):
+  - LQ-1K-JPG.zip — 4,594,762 bytes (~4.4 MiB)
+  - LQ-2K-JPG.zip — 11,020,029 bytes (~10.5 MiB)
+  - LQ-4K-JPG.zip — 29,946,693 bytes (~28.6 MiB)
+  - LQ-1K-PNG.zip — 8,875,502 bytes (~8.5 MiB)
+  - LQ-2K-PNG.zip — 27,171,356 bytes (~25.9 MiB)
+  - LQ-4K-PNG.zip — 27,798,384 bytes (~26.5 MiB)
+  URLs follow https://ambientcg.com/get?file=3DApple002_<variant>.zip
+
+API and automation
+------------------
+- Current API v3: https://ambientcg.com/api/v3/assets (metadata + downloadable files), /categories, /collections, /rss, /user
+  Example: https://ambientcg.com/api/v3/assets?id=Metal064&include=downloads&limit=1
+- Legacy API v2 (no longer updated): /full_json, /downloads_csv, /categories_json, /releases_rss under https://ambientcg.com/api/v2/
+- Downloads CSV endpoint: https://ambientcg.com/api/v2/downloads_csv/
+- Docs: https://docs.ambientcg.com/api/ and https://docs.ambientcg.com/api/v3/assets/
+
+Note: only website metadata/API responses were fetched for this summary; no asset archives were downloaded.

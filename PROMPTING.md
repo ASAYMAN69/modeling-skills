@@ -40,6 +40,13 @@ For Unreal/technical-art briefs, use the production-vocabulary terms (World Part
 
 When a transcript is poetic or unclear (e.g. the realism transcript), save the user's exact wording and a best-effort gloss, but do **not** invent standard techniques: file ambiguous lines as their own entries with a REVIEW_NEEDED flag. The realism batch added 8 such files (`darkness`, `light`, `heads-falling`, `things-fade`, `shower`, `thinkers`, `your-eye`, `comment-milkshake`); the transcript's line boundaries do not clearly delimit the user's claimed eight.
 
+## Reference data (not prompt keywords)
+
+For later modelling, saved non-keyword reference material lives outside the term index:
+`data/repository-shortlist.csv` (ranked repository shortlist) and `sources/reference/`
+(physicallybased.info and ambientCG saved content). Use these as research/reference only —
+they are not keywords and should not be inserted into keyword-stacked prompts.
+
 ## Template — keyword-stacked prompt
 
 ```

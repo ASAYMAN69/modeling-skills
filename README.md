@@ -21,6 +21,13 @@ Generic keywords still look like a game. Keywords paired with a **specific fix o
 - [Unreal / technical-art brief — six prompt blocks](workflows/unreal-tech-art-brief.md)
 - [Realism keywords — eight (per the user's claim)](workflows/realism-eight-keywords.md) — short poetic transcript; 8 ambiguous keyword files, all flagged REVIEW_NEEDED. The transcript does not clearly delimit the eight; every line is listed for clarification. — the user's World / Lighting / Look / Animation / Performance / Deliverable blocks plus the full 149-term vocabulary grouped by block.
 
+## Reference data (not keywords)
+
+Saved non-keyword material for later 3D modelling — **not** listed in `terms.json`/`terms/`:
+- [Repository shortlist CSV](data/repository-shortlist.csv) (+ [note](data/README.md)) — a ranked repository shortlist for later reference, not a keyword/skill.
+- [physicallybased.info](sources/reference/physicallybased-info/) (+ [note](sources/reference/README.md)) — saved PBR-values database content for reference.
+- [ambientCG](sources/reference/ambientcg/) (+ [note](sources/reference/README.md)) — saved ambientCG content (free PBR materials/HDRIs/models, CC0) for reference.
+
 ## Prompting rules
 
 See [PROMPTING.md](PROMPTING.md) for the pipeline order, the job-assignment rule, and a copy-paste prompt template.
