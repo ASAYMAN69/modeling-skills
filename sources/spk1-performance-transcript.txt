@@ -1,0 +1,87 @@
+SPK_1
+0:00
+You ask AI for fast and Furious, you got Slow and furious.
+
+SPK_1
+0:03
+Don't type.
+
+SPK_1
+0:04
+Fix the lag.
+
+SPK_1
+0:05
+Use these 12 words.
+
+SPK_1
+0:06
+Frustum culling Deletes everything behind you.
+
+SPK_1
+0:08
+Occlusion Culling everything behind the walls.
+
+SPK_1
+0:11
+Draw call Batching sends the street as one order, but that tiny car has more triangles than pixels.
+
+SPK_1
+0:16
+Level of detail strips it.
+
+SPK_1
+0:18
+Billboard imposters turn the skyline into cardboard, but this tunnel has 40 lamps.
+
+SPK_1
+0:22
+Light baking paints them on, but every spark leaves garbage.
+
+SPK_1
+0:25
+Object pooling reuses them.
+
+SPK_1
+0:27
+60 Frames, but it's over 140 megabytes.
+
+SPK_1
+0:30
+Here's everything at its file S Mesh quantization shrinks the trash can.
+
+SPK_1
+0:34
+Trim sheets.
+
+SPK_1
+0:35
+Cover the street with one picture.
+
+SPK_1
+0:37
+Tree shaking drops dead.
+
+SPK_1
+0:38
+Code Audio synthesis plays the music from maths.
+
+SPK_1
+0:41
+One thing left the whole city.
+
+SPK_1
+0:43
+Procedural generation.
+
+SPK_1
+0:45
+Now it's one number, same race.
+
+SPK_1
+0:47
+1.4 Megabytes.
+
+SPK_1
+0:48
+Send this to the friend whose laptop screams Comment turbo for all 12 prompts.

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "sources": [
     "video1-snow-globe",
     "video2-jungle",
@@ -9,7 +9,8 @@
     "temple-sky",
     "ocean-bear",
     "unreal-glossary",
-    "realism-keywords"
+    "realism-keywords",
+    "spk1"
   ],
   "terms": [
     {
@@ -577,7 +578,8 @@
       "file": "terms/lod.md",
       "sources": [
         "prompt-md",
-        "unreal-glossary"
+        "unreal-glossary",
+        "spk1"
       ]
     },
     {
@@ -3170,7 +3172,8 @@
       "file": "terms/draw-call.md",
       "sources": [
         "prompt-md",
-        "unreal-glossary"
+        "unreal-glossary",
+        "spk1"
       ]
     },
     {
@@ -4024,7 +4027,8 @@
       "category": "World building / streaming",
       "file": "terms/occlusion-culling.md",
       "sources": [
-        "unreal-glossary"
+        "unreal-glossary",
+        "spk1"
       ]
     },
     {
@@ -4033,7 +4037,8 @@
       "category": "World building / streaming",
       "file": "terms/frustum-culling.md",
       "sources": [
-        "unreal-glossary"
+        "unreal-glossary",
+        "spk1"
       ]
     },
     {
@@ -4755,6 +4760,69 @@
       "sources": [
         "realism-keywords"
       ]
+    },
+    {
+      "slug": "billboard-imposter",
+      "name": "Billboard Imposter",
+      "category": "Performance / rendering",
+      "file": "terms/billboard-imposter.md",
+      "sources": [
+        "spk1"
+      ]
+    },
+    {
+      "slug": "light-baking",
+      "name": "Light Baking",
+      "category": "Performance / rendering",
+      "file": "terms/light-baking.md",
+      "sources": [
+        "spk1"
+      ]
+    },
+    {
+      "slug": "object-pooling",
+      "name": "Object Pooling",
+      "category": "Performance / rendering",
+      "file": "terms/object-pooling.md",
+      "sources": [
+        "spk1"
+      ]
+    },
+    {
+      "slug": "mesh-quantization",
+      "name": "Mesh Quantization",
+      "category": "Performance / rendering",
+      "file": "terms/mesh-quantization.md",
+      "sources": [
+        "spk1"
+      ]
+    },
+    {
+      "slug": "tree-shaking",
+      "name": "Tree Shaking",
+      "category": "Performance / rendering",
+      "file": "terms/tree-shaking.md",
+      "sources": [
+        "spk1"
+      ]
+    },
+    {
+      "slug": "procedural-generation",
+      "name": "Procedural Generation",
+      "category": "Performance / rendering",
+      "file": "terms/procedural-generation.md",
+      "sources": [
+        "spk1"
+      ]
+    },
+    {
+      "slug": "audio-synth",
+      "name": "Audio Synth",
+      "category": "Performance / rendering",
+      "file": "terms/audio-synth.md",
+      "sources": [
+        "spk1"
+      ]
     }
   ],
   "workflows": [
@@ -4789,6 +4857,10 @@
     {
       "slug": "realism-eight-keywords",
       "file": "workflows/realism-eight-keywords.md"
+    },
+    {
+      "slug": "spk1-performance-12-techniques",
+      "file": "workflows/spk1-performance-12-techniques.md"
     }
   ]
 }

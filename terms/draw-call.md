@@ -25,3 +25,11 @@
   - "a command to render a batch of geometry."
 - **What it changes for a brief:** Clarifies the existing term with the user's Unreal-specific definition.
 - Original source lines above are unchanged. This entry upgrades the existing term with the user's Unreal-specific definition; nothing was deleted.
+
+## Additional source — SPK_1 performance transcript (2026-12-27)
+
+- **Source file:** `sources/spk1-performance-transcript.txt` (SPK_1 timestamped transcript, kept verbatim)
+- **Source line (verbatim, kept exactly as written):**
+  - "Draw call Batching sends the street as one order, but that tiny car has more triangles than pixels."
+- **Context/gloss:** Third keyword: draw-call batching sends the street as one order, while the tiny car still has more triangles than pixels. Same concept as the saved draw-call term; the transcript adds the triangle/pixel cost observation.
+- Original source lines above are unchanged. The transcript is informal; its phrasing is kept verbatim and any unclear parts are flagged in `reviews/review-2026-12-27-spk1.md`.

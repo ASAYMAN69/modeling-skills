@@ -47,6 +47,10 @@ For later modelling, saved non-keyword reference material lives outside the term
 (physicallybased.info and ambientCG saved content). Use these as research/reference only —
 they are not keywords and should not be inserted into keyword-stacked prompts.
 
+## Note — performance/optimization vocabulary (SPK_1)
+
+For performance/optimization briefs, the SPK_1 transcript added terms for culling (frustum/occlusion), draw-call batching, LOD, billboard imposters, light baking, object pooling, mesh quantization, tree shaking, procedural generation, and code audio synthesis. Use them with the existing pipeline/job rules; the transcript is informal, so ambiguous/garbled lines (e.g. 'file S') are kept verbatim and flagged rather than invented.
+
 ## Template — keyword-stacked prompt
 
 ```
