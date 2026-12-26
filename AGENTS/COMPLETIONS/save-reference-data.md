@@ -20,8 +20,8 @@
 
 ## Commit / push
 - Branch: `feat/temple-ocean-batch` (the branch carrying prior batches).
-- Commit: `dbcfcac` — "Add reference data: repository shortlist CSV + physicallybased-info/ambientCG saved content" (12 files).
-- Push: **succeeded** — `dbcfcac` is on `origin/feat/temple-ocean-batch` (branch tracking established).
+- Commits: `dbcfcac` (add reference data, 12 files) and `d3820b8` (update this report with the final status).
+- Push: **succeeded** — both commits are on `origin/feat/temple-ocean-batch` (in sync; branch tracking established). PR: https://github.com/ASAYMAN69/modeling-skills/pull/3 (existing PR for the branch; a comment was added noting the reference data).
 
 ## Ambiguity / notes
 - The CSV is a generic repository shortlist (not 3D-specific); it was saved as-is per the task and labelled as reference-only.
