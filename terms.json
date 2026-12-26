@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sources": [
     "video1-snow-globe",
     "video2-jungle",
     "prompt-md",
-    "video4-banaras"
+    "video4-banaras",
+    "temple-sky",
+    "ocean-bear",
+    "unreal-glossary",
+    "realism-keywords"
   ],
   "terms": [
     {
@@ -34,7 +38,8 @@
       "file": "terms/procedural-modeling.md",
       "sources": [
         "video1",
-        "video4"
+        "video4",
+        "temple-sky"
       ]
     },
     {
@@ -45,7 +50,8 @@
       "sources": [
         "video1",
         "prompt-md",
-        "video4"
+        "video4",
+        "unreal-glossary"
       ]
     },
     {
@@ -75,7 +81,8 @@
       "sources": [
         "video1",
         "video2",
-        "prompt-md"
+        "prompt-md",
+        "ocean-bear"
       ]
     },
     {
@@ -87,7 +94,8 @@
         "video1",
         "video2",
         "prompt-md",
-        "video4"
+        "video4",
+        "temple-sky"
       ]
     },
     {
@@ -97,7 +105,8 @@
       "file": "terms/depth-of-field.md",
       "sources": [
         "video1",
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -172,7 +181,9 @@
       "file": "terms/ambient-occlusion.md",
       "sources": [
         "video2",
-        "prompt-md"
+        "prompt-md",
+        "ocean-bear",
+        "unreal-glossary"
       ]
     },
     {
@@ -229,7 +240,8 @@
       "file": "terms/subsurface-scattering.md",
       "sources": [
         "video2",
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -239,7 +251,8 @@
       "file": "terms/global-illumination.md",
       "sources": [
         "video2",
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -563,7 +576,8 @@
       "category": "Geometry & form / topology",
       "file": "terms/lod.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -716,7 +730,8 @@
       "category": "Modeling operations / hard-surface",
       "file": "terms/blockout.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1436,7 +1451,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/texel-density.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1508,7 +1524,9 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/roughness.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "ocean-bear",
+        "unreal-glossary"
       ]
     },
     {
@@ -1517,7 +1535,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/metallic.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1526,7 +1545,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/specular.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1544,7 +1564,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/normal-map.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1562,7 +1583,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/height-map.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1643,7 +1665,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/clearcoat.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1661,7 +1684,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/anisotropy.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1688,7 +1712,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/shader.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1724,7 +1749,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/trim-sheet.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1742,7 +1768,8 @@
       "category": "Materials & surfaces / UV & texturing",
       "file": "terms/decal.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1868,7 +1895,8 @@
       "category": "Lighting, camera & rendering",
       "file": "terms/hdri.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1985,7 +2013,8 @@
       "category": "Lighting, camera & rendering",
       "file": "terms/contact-shadow.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -1994,7 +2023,8 @@
       "category": "Lighting, camera & rendering",
       "file": "terms/exposure.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2031,7 +2061,8 @@
       "file": "terms/bloom.md",
       "sources": [
         "prompt-md",
-        "video4"
+        "video4",
+        "unreal-glossary"
       ]
     },
     {
@@ -2067,7 +2098,8 @@
       "category": "Lighting, camera & rendering",
       "file": "terms/motion-blur.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2130,7 +2162,8 @@
       "category": "Lighting, camera & rendering",
       "file": "terms/beauty-pass.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2139,7 +2172,8 @@
       "category": "Lighting, camera & rendering",
       "file": "terms/render-pass.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2148,7 +2182,8 @@
       "category": "Lighting, camera & rendering",
       "file": "terms/compositing.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2211,7 +2246,8 @@
       "category": "Rigging & animation",
       "file": "terms/bone.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2229,7 +2265,8 @@
       "category": "Rigging & animation",
       "file": "terms/ik.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2238,7 +2275,8 @@
       "category": "Rigging & animation",
       "file": "terms/fk.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2247,16 +2285,8 @@
       "category": "Rigging & animation",
       "file": "terms/control-rig.md",
       "sources": [
-        "prompt-md"
-      ]
-    },
-    {
-      "slug": "control-rig-unreal",
-      "name": "Control Rig (Unreal)",
-      "category": "Unreal Engine / real-time",
-      "file": "terms/control-rig-unreal.md",
-      "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2346,7 +2376,8 @@
       "category": "Rigging & animation",
       "file": "terms/retargeting.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2373,7 +2404,8 @@
       "category": "Rigging & animation",
       "file": "terms/facial-rig.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2391,7 +2423,8 @@
       "category": "Rigging & animation",
       "file": "terms/morph-target.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2598,7 +2631,8 @@
       "category": "Rigging & animation",
       "file": "terms/root-motion.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2661,7 +2695,8 @@
       "category": "FX, simulation & environment",
       "file": "terms/fluid-sim.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2707,7 +2742,8 @@
       "file": "terms/instancing.md",
       "sources": [
         "prompt-md",
-        "video4"
+        "video4",
+        "unreal-glossary"
       ]
     },
     {
@@ -2734,7 +2770,8 @@
       "category": "FX, simulation & environment",
       "file": "terms/heightmap.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2743,7 +2780,8 @@
       "category": "FX, simulation & environment",
       "file": "terms/splat-map.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2806,7 +2844,8 @@
       "category": "FX, simulation & environment",
       "file": "terms/vdb.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2815,7 +2854,8 @@
       "category": "FX, simulation & environment",
       "file": "terms/destruction-sim.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2824,7 +2864,8 @@
       "category": "FX, simulation & environment",
       "file": "terms/fracture.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2887,7 +2928,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/world-partition.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2896,7 +2938,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/nanite.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2905,7 +2948,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/lumen.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2914,7 +2958,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/virtual-shadow-maps.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2932,7 +2977,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/material-instance.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2941,7 +2987,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/master-material.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2959,7 +3006,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/post-process-volume.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2968,7 +3016,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/sequencer.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2977,7 +3026,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/level-sequence.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -2986,7 +3036,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/cine-camera.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3022,7 +3073,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/chaos.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3031,7 +3083,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/niagara.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3040,7 +3093,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/landscape.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3049,7 +3103,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/foliage-tool.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3058,7 +3113,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/hlod.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3067,7 +3123,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/lightmass.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3112,7 +3169,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/draw-call.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3121,7 +3179,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/overdraw.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3130,7 +3189,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/shader-complexity.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3139,7 +3199,8 @@
       "category": "Unreal Engine / real-time",
       "file": "terms/frame-budget.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3562,7 +3623,8 @@
       "category": "Pipeline, formats & production",
       "file": "terms/mipmap.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3589,7 +3651,8 @@
       "category": "Pipeline, formats & production",
       "file": "terms/collision-mesh.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3598,7 +3661,8 @@
       "category": "Pipeline, formats & production",
       "file": "terms/convex-hull.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3607,7 +3671,8 @@
       "category": "Pipeline, formats & production",
       "file": "terms/socket.md",
       "sources": [
-        "prompt-md"
+        "prompt-md",
+        "unreal-glossary"
       ]
     },
     {
@@ -3679,7 +3744,1016 @@
       "category": "Post / look",
       "file": "terms/color-grading.md",
       "sources": [
-        "video4"
+        "video4",
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "silent-distance-fields",
+      "name": "Silent Distance Fields",
+      "category": "Geometry detail / surface",
+      "file": "terms/silent-distance-fields.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "instanced-hurry",
+      "name": "Instanced Hurry",
+      "category": "Vegetation / procedural growth",
+      "file": "terms/instanced-hurry.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "ball-dressing",
+      "name": "Ball Dressing",
+      "category": "Detail / props",
+      "file": "terms/ball-dressing.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "flowmax",
+      "name": "Flowmax",
+      "category": "Water / motion",
+      "file": "terms/flowmax.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "global-regulation",
+      "name": "Global Regulation",
+      "category": "Pipeline / production",
+      "file": "terms/global-regulation.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "godwaves",
+      "name": "Godwaves",
+      "category": "Lighting / atmosphere",
+      "file": "terms/godwaves.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "volumetric-clouds",
+      "name": "Volumetric Clouds",
+      "category": "Atmosphere / clouds",
+      "file": "terms/volumetric-clouds.md",
+      "sources": [
+        "temple-sky"
+      ]
+    },
+    {
+      "slug": "procedural-noise",
+      "name": "Procedural Noise",
+      "category": "Materials & surfaces / texture",
+      "file": "terms/procedural-noise.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "flat-to-sand",
+      "name": "The Flat Fear (flat-to-sand transition)",
+      "category": "Geometry detail / surface",
+      "file": "terms/flat-to-sand.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "smooth-breath",
+      "name": "Smooth Breath",
+      "category": "Geometry detail / surface",
+      "file": "terms/smooth-breath.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "shine-vs-dull",
+      "name": "Last Shines / Last Stays Dull",
+      "category": "Materials / surface finish",
+      "file": "terms/shine-vs-dull.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "surface-scattering",
+      "name": "Some Surface Scattered",
+      "category": "Materials & surfaces",
+      "file": "terms/surface-scattering.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "jellyfish-closed-surface",
+      "name": "One Closed for the Jellyfish",
+      "category": "Geometry detail / surface",
+      "file": "terms/jellyfish-closed-surface.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "planner-of-fractions",
+      "name": "Planner of Fractions",
+      "category": "Pipeline / production",
+      "file": "terms/planner-of-fractions.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "dark-pool-mirror",
+      "name": "The Dark Pool Becomes a Mirror",
+      "category": "Materials & surfaces / reflection",
+      "file": "terms/dark-pool-mirror.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "water-plastics",
+      "name": "Water Plastics",
+      "category": "Materials / surface",
+      "file": "terms/water-plastics.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "seabird-ripples",
+      "name": "Sunlight Ripples Across the Seabird",
+      "category": "Lighting / camera",
+      "file": "terms/seabird-ripples.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "no-wind-light",
+      "name": "For No Wind Light",
+      "category": "Lighting / atmosphere",
+      "file": "terms/no-wind-light.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "every-edge-pats",
+      "name": "Every Edge Pats",
+      "category": "Geometry detail / surface",
+      "file": "terms/every-edge-pats.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "electric-fog",
+      "name": "The Electric Fog",
+      "category": "FX / atmosphere",
+      "file": "terms/electric-fog.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "emissive-blood",
+      "name": "Emissive Blood",
+      "category": "Lighting / materials",
+      "file": "terms/emissive-blood.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "tornado",
+      "name": "This Is Tornado",
+      "category": "FX / atmosphere",
+      "file": "terms/tornado.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "sound-game",
+      "name": "Sound Game",
+      "category": "Post / look",
+      "file": "terms/sound-game.md",
+      "sources": [
+        "ocean-bear"
+      ]
+    },
+    {
+      "slug": "cell",
+      "name": "Cell",
+      "category": "World building / streaming",
+      "file": "terms/cell.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "level-streaming",
+      "name": "Level streaming",
+      "category": "World building / streaming",
+      "file": "terms/level-streaming.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "persistent-level",
+      "name": "Persistent level",
+      "category": "World building / streaming",
+      "file": "terms/persistent-level.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "sublevel",
+      "name": "Sublevel",
+      "category": "World building / streaming",
+      "file": "terms/sublevel.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "one-file-per-actor",
+      "name": "One File Per Actor (OFPA)",
+      "category": "World building / streaming",
+      "file": "terms/one-file-per-actor.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "data-layer",
+      "name": "Data Layer",
+      "category": "World building / streaming",
+      "file": "terms/data-layer.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "cull-distance",
+      "name": "Cull distance",
+      "category": "World building / streaming",
+      "file": "terms/cull-distance.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "occlusion-culling",
+      "name": "Occlusion culling",
+      "category": "World building / streaming",
+      "file": "terms/occlusion-culling.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "frustum-culling",
+      "name": "Frustum culling",
+      "category": "World building / streaming",
+      "file": "terms/frustum-culling.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "streaming-pool",
+      "name": "Streaming pool",
+      "category": "World building / streaming",
+      "file": "terms/streaming-pool.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "world-composition",
+      "name": "World composition",
+      "category": "World building / streaming",
+      "file": "terms/world-composition.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "level-bounds",
+      "name": "Level bounds",
+      "category": "World building / streaming",
+      "file": "terms/level-bounds.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "world-origin-rebasing",
+      "name": "World origin rebasing",
+      "category": "World building / streaming",
+      "file": "terms/world-origin-rebasing.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "baked-lighting",
+      "name": "Baked lighting",
+      "category": "Lighting / global illumination",
+      "file": "terms/baked-lighting.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "lightmap",
+      "name": "Lightmap",
+      "category": "Lighting / global illumination",
+      "file": "terms/lightmap.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "light-probe",
+      "name": "Light probe",
+      "category": "Lighting / global illumination",
+      "file": "terms/light-probe.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "reflection-capture",
+      "name": "Reflection capture",
+      "category": "Lighting / global illumination",
+      "file": "terms/reflection-capture.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "screen-space-reflections",
+      "name": "Screen-space reflections (SSR)",
+      "category": "Lighting / global illumination",
+      "file": "terms/screen-space-reflections.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "ray-traced-reflections",
+      "name": "Ray-traced reflections",
+      "category": "Lighting / global illumination",
+      "file": "terms/ray-traced-reflections.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "cascaded-shadow-maps",
+      "name": "Cascaded shadow maps (CSM)",
+      "category": "Lighting / global illumination",
+      "file": "terms/cascaded-shadow-maps.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "ssao",
+      "name": "SSAO",
+      "category": "Lighting / global illumination",
+      "file": "terms/ssao.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "indirect-lighting",
+      "name": "Indirect lighting",
+      "category": "Lighting / global illumination",
+      "file": "terms/indirect-lighting.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "direct-lighting",
+      "name": "Direct lighting",
+      "category": "Lighting / global illumination",
+      "file": "terms/direct-lighting.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "sky-light",
+      "name": "Sky light",
+      "category": "Lighting / global illumination",
+      "file": "terms/sky-light.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "auto-exposure",
+      "name": "Auto exposure",
+      "category": "Lighting / global illumination",
+      "file": "terms/auto-exposure.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "lut",
+      "name": "LUT",
+      "category": "Rendering / post-processing",
+      "file": "terms/lut.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "tone-mapping",
+      "name": "Tone mapping",
+      "category": "Rendering / post-processing",
+      "file": "terms/tone-mapping.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "chromatic-aberration",
+      "name": "Chromatic aberration",
+      "category": "Rendering / post-processing",
+      "file": "terms/chromatic-aberration.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "vignette",
+      "name": "Vignette",
+      "category": "Rendering / post-processing",
+      "file": "terms/vignette.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "film-grain",
+      "name": "Film grain",
+      "category": "Rendering / post-processing",
+      "file": "terms/film-grain.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "lens-flare",
+      "name": "Lens flare",
+      "category": "Rendering / post-processing",
+      "file": "terms/lens-flare.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "anti-aliasing",
+      "name": "Anti-aliasing",
+      "category": "Rendering / post-processing",
+      "file": "terms/anti-aliasing.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "taa",
+      "name": "TAA",
+      "category": "Rendering / post-processing",
+      "file": "terms/taa.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "dlss",
+      "name": "DLSS",
+      "category": "Rendering / post-processing",
+      "file": "terms/dlss.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "fsr",
+      "name": "FSR",
+      "category": "Rendering / post-processing",
+      "file": "terms/fsr.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "tsr",
+      "name": "TSR",
+      "category": "Rendering / post-processing",
+      "file": "terms/tsr.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "camera-cut-track",
+      "name": "Camera cut track",
+      "category": "Rendering / post-processing",
+      "file": "terms/camera-cut-track.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "base-color-albedo",
+      "name": "Base color / albedo",
+      "category": "Materials & shading",
+      "file": "terms/base-color-albedo.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "ambient-occlusion-map",
+      "name": "Ambient occlusion map",
+      "category": "Materials & shading",
+      "file": "terms/ambient-occlusion-map.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "orm-map",
+      "name": "ORM map",
+      "category": "Materials & shading",
+      "file": "terms/orm-map.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "mask-map",
+      "name": "Mask map",
+      "category": "Materials & shading",
+      "file": "terms/mask-map.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "material-function",
+      "name": "Material function",
+      "category": "Materials & shading",
+      "file": "terms/material-function.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "parallax-occlusion-mapping",
+      "name": "Parallax occlusion mapping",
+      "category": "Materials & shading",
+      "file": "terms/parallax-occlusion-mapping.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "triplanar-mapping",
+      "name": "Triplanar mapping",
+      "category": "Materials & shading",
+      "file": "terms/triplanar-mapping.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "world-aligned-texture",
+      "name": "World-aligned texture",
+      "category": "Materials & shading",
+      "file": "terms/world-aligned-texture.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "skeletal-mesh",
+      "name": "Skeletal mesh",
+      "category": "Animation & rigging",
+      "file": "terms/skeletal-mesh.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "skeleton",
+      "name": "Skeleton",
+      "category": "Animation & rigging",
+      "file": "terms/skeleton.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "skeletal-animation",
+      "name": "Skeletal animation",
+      "category": "Animation & rigging",
+      "file": "terms/skeletal-animation.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "full-body-ik",
+      "name": "Full Body IK",
+      "category": "Animation & rigging",
+      "file": "terms/full-body-ik.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "blend-space",
+      "name": "Blend space",
+      "category": "Animation & rigging",
+      "file": "terms/blend-space.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "state-machine",
+      "name": "State machine",
+      "category": "Animation & rigging",
+      "file": "terms/state-machine.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "animation-blueprint",
+      "name": "Animation blueprint",
+      "category": "Animation & rigging",
+      "file": "terms/animation-blueprint.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "montage",
+      "name": "Montage",
+      "category": "Animation & rigging",
+      "file": "terms/montage.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "anim-notify",
+      "name": "Anim notify",
+      "category": "Animation & rigging",
+      "file": "terms/anim-notify.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "additive-animation",
+      "name": "Additive animation",
+      "category": "Animation & rigging",
+      "file": "terms/additive-animation.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "layered-blend",
+      "name": "Layered blend",
+      "category": "Animation & rigging",
+      "file": "terms/layered-blend.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "sync-group",
+      "name": "Sync group",
+      "category": "Animation & rigging",
+      "file": "terms/sync-group.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "motion-warping",
+      "name": "Motion warping",
+      "category": "Animation & rigging",
+      "file": "terms/motion-warping.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "pose-browser",
+      "name": "Pose browser",
+      "category": "Animation & rigging",
+      "file": "terms/pose-browser.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "poly-budget",
+      "name": "Poly budget",
+      "category": "Geometry / optimization",
+      "file": "terms/poly-budget.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "triangle-count",
+      "name": "Triangle count",
+      "category": "Geometry / optimization",
+      "file": "terms/triangle-count.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "texture-streaming",
+      "name": "Texture streaming",
+      "category": "Geometry / optimization",
+      "file": "terms/texture-streaming.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "lod-bias",
+      "name": "LOD bias",
+      "category": "Geometry / optimization",
+      "file": "terms/lod-bias.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "nanite-fallback-mesh",
+      "name": "Nanite fallback mesh",
+      "category": "Geometry / optimization",
+      "file": "terms/nanite-fallback-mesh.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "distance-field",
+      "name": "Distance field",
+      "category": "Geometry / optimization",
+      "file": "terms/distance-field.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "gpu-bound",
+      "name": "GPU-bound",
+      "category": "Geometry / optimization",
+      "file": "terms/gpu-bound.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "cpu-bound",
+      "name": "CPU-bound",
+      "category": "Geometry / optimization",
+      "file": "terms/cpu-bound.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "memory-budget",
+      "name": "Memory budget",
+      "category": "Geometry / optimization",
+      "file": "terms/memory-budget.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "procedural-content-generation",
+      "name": "Procedural content generation (PCG)",
+      "category": "Environment / level art",
+      "file": "terms/procedural-content-generation.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "biome",
+      "name": "Biome",
+      "category": "Environment / level art",
+      "file": "terms/biome.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "modular-kit",
+      "name": "Modular kit",
+      "category": "Environment / level art",
+      "file": "terms/modular-kit.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "vertex-paint",
+      "name": "Vertex paint",
+      "category": "Environment / level art",
+      "file": "terms/vertex-paint.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "mesh-blending",
+      "name": "Mesh blending",
+      "category": "Environment / level art",
+      "file": "terms/mesh-blending.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "asset-kit",
+      "name": "Asset kit",
+      "category": "Environment / level art",
+      "file": "terms/asset-kit.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "set-dressing",
+      "name": "Set dressing",
+      "category": "Environment / level art",
+      "file": "terms/set-dressing.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "emitter",
+      "name": "Emitter",
+      "category": "VFX / simulation",
+      "file": "terms/emitter.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "gpu-particles",
+      "name": "GPU particles",
+      "category": "VFX / simulation",
+      "file": "terms/gpu-particles.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "sprite-particle",
+      "name": "Sprite particle",
+      "category": "VFX / simulation",
+      "file": "terms/sprite-particle.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "mesh-particle",
+      "name": "Mesh particle",
+      "category": "VFX / simulation",
+      "file": "terms/mesh-particle.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "ribbon-renderer",
+      "name": "Ribbon renderer",
+      "category": "VFX / simulation",
+      "file": "terms/ribbon-renderer.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "volumetric-fog",
+      "name": "Volumetric fog",
+      "category": "VFX / simulation",
+      "file": "terms/volumetric-fog.md",
+      "sources": [
+        "unreal-glossary"
+      ]
+    },
+    {
+      "slug": "darkness",
+      "name": "Darkness",
+      "category": "Lighting / atmosphere",
+      "file": "terms/darkness.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "light",
+      "name": "Light",
+      "category": "Lighting",
+      "file": "terms/light.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "heads-falling",
+      "name": "Heads Falling",
+      "category": "Animation / motion",
+      "file": "terms/heads-falling.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "things-fade",
+      "name": "Things Fade",
+      "category": "Materials / transparency",
+      "file": "terms/things-fade.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "shower",
+      "name": "Shower",
+      "category": "FX / particles",
+      "file": "terms/shower.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "thinkers",
+      "name": "Thinkers",
+      "category": "Unclear / context",
+      "file": "terms/thinkers.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "your-eye",
+      "name": "Your Eye Knows What I Am",
+      "category": "Camera / viewer",
+      "file": "terms/your-eye.md",
+      "sources": [
+        "realism-keywords"
+      ]
+    },
+    {
+      "slug": "comment-milkshake",
+      "name": "Comment Milkshake",
+      "category": "Prompt / delivery instruction",
+      "file": "terms/comment-milkshake.md",
+      "sources": [
+        "realism-keywords"
       ]
     }
   ],
@@ -3699,6 +4773,22 @@
     {
       "slug": "video4-banaras-8-keywords",
       "file": "workflows/video4-banaras-8-keywords.md"
+    },
+    {
+      "slug": "temple-sky-9-keywords",
+      "file": "workflows/temple-sky-9-keywords.md"
+    },
+    {
+      "slug": "ocean-bear-12-lines",
+      "file": "workflows/ocean-bear-12-lines.md"
+    },
+    {
+      "slug": "unreal-tech-art-brief",
+      "file": "workflows/unreal-tech-art-brief.md"
+    },
+    {
+      "slug": "realism-eight-keywords",
+      "file": "workflows/realism-eight-keywords.md"
     }
   ]
 }

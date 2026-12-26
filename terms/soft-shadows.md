@@ -24,3 +24,12 @@ Soft-edged contact and cast shadows anchor objects to surfaces and give light di
   - "**Soft shadows** — blurred shadows from large or distant sources."  (section: Lighting, camera, and rendering)
     Detail as written: blurred shadows from large or distant sources.
 - The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
+
+## Additional source — Ocean bear transcript (2026-12-25)
+
+- **Source file:** `sources/ocean-bear-transcript.txt`
+- **Source:** Ocean bear transcript, step 6
+- **Source line (verbatim, kept exactly as written):**
+  - "Soft shadows. The soap finally sits in the way."
+- **Context/gloss:** Sixth keyword: soft shadows, then the observation that the object ('the soap') finally sits/rests properly. Same term as the saved soft-shadows file (soft-edged, grounding shadows).
+- Original source lines above are unchanged. The user's wording is often poetic/non-standard; ambiguous lines are flagged in `reviews/review-2026-12-25-ocean-bear.md`, not silently renamed.
