@@ -20,8 +20,8 @@
 
 ## Commit / push
 - Branch: `feat/temple-ocean-batch` (the branch carrying prior batches).
-- Commit: `Add reference data: repository shortlist CSV + physicallybased-info/ambientCG saved content` (see `git log`).
-- **Push:** attempted on the branch; the environment's GitHub token is invalid, so the push may fail with a credential prompt. If so, the commit is safe locally — re-auth (`gh auth login`) or push manually. (Report the actual result here after the push attempt.)
+- Commit: `dbcfcac` — "Add reference data: repository shortlist CSV + physicallybased-info/ambientCG saved content" (12 files).
+- Push: **succeeded** — `dbcfcac` is on `origin/feat/temple-ocean-batch` (branch tracking established).
 
 ## Ambiguity / notes
 - The CSV is a generic repository shortlist (not 3D-specific); it was saved as-is per the task and labelled as reference-only.
