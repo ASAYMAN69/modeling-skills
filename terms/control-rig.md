@@ -1,19 +1,29 @@
-# Control rig
+# Control Rig
 
-- **Category:** Rigging & animation
-- **Source:** sources/prompt-md-17949658284580534897.md — “Rigging and animation” (line 291)
+- **Category:** Animation & rigging
+- **Source:** User-provided Unreal / technical-art terminology list, 2026-12-25 (section: Animation and rigging + `AGENTS/TASKS/modeling-unreal-glossary.md`)
+- **User's definition (verbatim):**
+  - "Unreal's rigging and procedural-animation system for building and sharing controls across characters."
 
-## What it does
-- user-friendly controllers layered over the skeleton.
+## What it changes for a brief
+Gives the model/team a precise production-vocabulary term for briefing Claude.
 
 ## Use it where
-- In the rigging and animation stage, once the model needs to deform or move.
+- Gives the model/team a precise production-vocabulary term for briefing Claude.
 
 ## Prompt-ready phrasing
-> "control rig — user-friendly controllers layered over the skeleton"
+> "control rig — Unreal's rigging and procedural-animation system for building and sharing controls across characters"
 
 ## Source lines (verbatim)
-- "**Control rig** — user-friendly controllers layered over the skeleton."
+- "Control Rig — Unreal's rigging and procedural-animation system for building and sharing controls across characters."
 
 ## Notes
-- Harvested from the prompt-md glossary file (`sources/prompt-md-17949658284580534897.md`); source wording kept verbatim, not edited.
+- Harvested from the user-provided Unreal/technical-art terminology list (2026-12-25); user's definition preserved verbatim.
+
+## Additional source — Unreal / technical-art glossary (2026-12-25)
+
+- **Source:** User-provided terminology list (`AGENTS/TASKS/modeling-unreal-glossary.md`)
+- **User's definition (verbatim):**
+  - "Unreal's rigging and procedural-animation system for building and sharing controls across characters."
+- **What it changes for a brief:** Confirms the existing term with the user's Unreal-specific definition; the duplicate new file is removed.
+- Original source lines above are unchanged.

@@ -27,3 +27,11 @@
   - "post processing, bloom से lights के आसपास हलका सा glow आता है"
 - **Context/gloss:** Bloom gives a slight glow around the lights. Same standalone meaning as this file's prompt-md definition ('glow around bright areas'). This usage supports keeping Bloom separate from the combined Bloom and Color Grading term; that prompt-md review item remains open for the user to confirm.
 - Original source lines above are unchanged; Hindi wording kept exactly as transcribed (unclear spots are flagged in `reviews/review-2026-12-24-video4.md`, not corrected).
+
+## Additional source — Unreal / technical-art glossary (2026-12-25)
+
+- **Source:** User-provided terminology list (`AGENTS/TASKS/modeling-unreal-glossary.md`), section: Rendering and post-processing
+- **User's definition (verbatim):**
+  - "glow spilling from bright areas."
+- **What it changes for a brief:** Clarifies the existing term with the user's Unreal-specific definition.
+- Original source lines above are unchanged. This entry upgrades the existing term with the user's Unreal-specific definition; nothing was deleted.

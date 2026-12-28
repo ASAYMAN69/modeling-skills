@@ -33,3 +33,11 @@ Physically based materials: base color, roughness, and metalness tuned per surfa
   - "तो add करते हैं PBR materials, इसे हर चीज light को अलग तरह reflect करती है"
 - **Context/gloss:** Everything reflects light differently (so stone looks like stone and wood like wood — the words right after are garbled in the transcript and are not relied on). Same meaning as the existing file.
 - Original source lines above are unchanged; Hindi wording kept exactly as transcribed (unclear spots are flagged in `reviews/review-2026-12-24-video4.md`, not corrected).
+
+## Additional source — Unreal / technical-art glossary (2026-12-25)
+
+- **Source:** User-provided terminology list (`AGENTS/TASKS/modeling-unreal-glossary.md`), section: Materials and shading
+- **User's definition (verbatim):**
+  - "physically based rendering; a consistent model of how light interacts with surfaces."
+- **What it changes for a brief:** Clarifies the existing term with the user's Unreal-specific definition.
+- Original source lines above are unchanged. This entry upgrades the existing term with the user's Unreal-specific definition; nothing was deleted.

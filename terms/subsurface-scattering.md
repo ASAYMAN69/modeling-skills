@@ -26,3 +26,11 @@ Light enters a material, scatters inside, and exits — thin translucent things 
   - "**Subsurface** — light scattering beneath the surface."  (section: UV, texturing, and materials)
     Detail as written: light scattering beneath the surface.
 - The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
+
+## Additional source — Unreal / technical-art glossary (2026-12-25)
+
+- **Source:** User-provided terminology list (`AGENTS/TASKS/modeling-unreal-glossary.md`), section: Materials and shading
+- **User's definition (verbatim):**
+  - "light penetrating and scattering under skin, wax, or marble."
+- **What it changes for a brief:** Clarifies the existing term with the user's Unreal-specific definition.
+- Original source lines above are unchanged. This entry upgrades the existing term with the user's Unreal-specific definition; nothing was deleted.

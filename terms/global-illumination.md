@@ -24,3 +24,11 @@ Light bouncing between surfaces (water → rock → canopy) instead of only dire
   - "**Global illumination** — indirect light bouncing between surfaces."  (section: Lighting, camera, and rendering)
     Detail as written: indirect light bouncing between surfaces.
 - The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
+
+## Additional source — Unreal / technical-art glossary (2026-12-25)
+
+- **Source:** User-provided terminology list (`AGENTS/TASKS/modeling-unreal-glossary.md`), section: Lighting and global illumination
+- **User's definition (verbatim):**
+  - "indirect light that bounces off surfaces and illuminates other surfaces."
+- **What it changes for a brief:** Clarifies the existing term with the user's Unreal-specific definition.
+- Original source lines above are unchanged. This entry upgrades the existing term with the user's Unreal-specific definition; nothing was deleted.

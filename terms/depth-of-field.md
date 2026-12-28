@@ -24,3 +24,11 @@ Shallow focus: the subject stays sharp while near/far background blurs, directin
   - "**Depth of field (DOF)** — blur based on distance from the focal plane."  (section: Lighting, camera, and rendering)
     Detail as written: blur based on distance from the focal plane.
 - The wording above is the new source's own definition of the same term; the original Video 1 / Video 2 lines above are unchanged.
+
+## Additional source — Unreal / technical-art glossary (2026-12-25)
+
+- **Source:** User-provided terminology list (`AGENTS/TASKS/modeling-unreal-glossary.md`), section: Rendering and post-processing
+- **User's definition (verbatim):**
+  - "blur based on distance from the focal plane."
+- **What it changes for a brief:** Clarifies the existing term with the user's Unreal-specific definition.
+- Original source lines above are unchanged. This entry upgrades the existing term with the user's Unreal-specific definition; nothing was deleted.

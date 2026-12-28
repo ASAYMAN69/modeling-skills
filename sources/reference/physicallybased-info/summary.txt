@@ -1,0 +1,43 @@
+Physically Based — physicallybased.info
+======================================
+
+Page title: Physically Based - The PBR values database
+Description: "A database of physically based values for CG artists"
+Saved: /mnt/ee/aprojects/experiments/physicallybased-info/index.html (raw HTML), index.md (readable text/markdown), summary.txt (this file)
+
+What the site is
+----------------
+Physically Based is an open-source reference database of physically based rendering (PBR) values for computer graphics artists. It is a lookup/validation reference, not a material library: each entry has at least one reference link so values can be checked. Data is compiled from publications, manufacturer documentation, and user measurements, and is continually updated. It is maintained by Anton Palmqvist. The database is separate from the website and is published as an open API (documentation at https://api.physicallybased.info/v2/), intended for use in DCC plug-ins, presets, web apps, or other integrations. Contributions (new materials, light sources, cameras, lens corrections, features) are welcome via the project's GitHub repository.
+
+Main sections on the site
+------------------------
+1. Materials (about 91 entries)
+   - Name, base color, complex IOR, IOR, specular, specular color/reflectance (F0), and density (kg/m3).
+   - Examples: Aluminum, Amber, Asphalt, Banana, Beer, Gold, Diamond, Water, etc.
+2. Light Sources (24 entries)
+   - Name, color temperature (K), and intensity (lumens, lux, or cd/m2 depending on type).
+   - Examples: Sun (5778 K, 128000 lx), Moon (4100 K, 0.32 lx), Candle Flame (1850 K, 13 lm), Arri SkyPanel, etc.
+3. Cameras (124 entries)
+   - Name, sensor size (mm), sensor aspect ratio, and crop factor.
+   - Examples: ARRI Alexa 35, RED V-Raptor, Sony VENICE 2, Blackmagic, DJI, Fujifilm, Nikon, etc.
+
+The page also has filter controls for renderers/engines, color spaces, and light units, plus a search box. A note at the bottom explains that values are starting points and should be adjusted with artistic judgment. Footer credits: made by Anton Palmqvist, data from the API at https://api.physicallybased.info/v2/.
+
+Other site pages (not saved in this folder)
+-----------------------------------------
+- /about — explains the database's sources, open API, contribution options, citation guidance, technical stack (Gatsby, Plausible analytics, FontAwesome, Google Fonts, Netlify; no cookies), and a contact form.
+- /tools — browser-based tools: a color space converter, an image EXIF reader (runs locally), an sRGB-to-linear converter, and a specular/IOR converter.
+
+Downloadable datasets / API assets
+----------------------------------
+All are small JSON files in the project's GitHub repository; none were downloaded here.
+- Repo: https://github.com/AntonPalmqvist/physically-based-api
+- Data: https://api.physicallybased.info/v2/ (API documentation)
+- materials.json — 342,004 bytes (~334 KiB)
+  https://github.com/AntonPalmqvist/physically-based-api/blob/main/deploy/v2/materials.json
+- lightsources.json — 78,591 bytes (~77 KiB)
+  https://github.com/AntonPalmqvist/physically-based-api/blob/main/deploy/v2/lightsources.json
+- cameras.json — 328,057 bytes (~320 KiB)
+  https://github.com/AntonPalmqvist/physically-based-api/blob/main/deploy/v2/cameras.json
+
+Data update dates shown on the page: materials and cameras — 11/4/2026; light sources — 10/22/2026.
